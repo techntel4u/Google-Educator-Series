@@ -1,6 +1,6 @@
 import html, re, os, sys
 sys.path.insert(0, os.path.dirname(__file__))
-from content import WORKSHOPS, ICONS, SERIES, LIBRARY, FAC_GUIDE
+from content import *
 
 OUT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 BY_SLUG = {w["slug"]: w for w in WORKSHOPS}
@@ -115,7 +115,18 @@ def home():
   <div class="container">
     <div class="grid grid-2">
       <div class="card"><h3>Why the badges matter</h3><p>Each badge shows you've learned a specific way to use Gemini in education and passed Google's check on it. The content lines up with the ISTE+ASCD standards for educators, so the badges carry weight beyond your own school.</p></div>
-      <div class="card"><h3>Want more?</h3><p>The full series has dozens of sessions for teachers, leaders and support staff, each with its own badge. <a href="{LIBRARY}" target="_blank" rel="noopener">See the full content library</a> or <a href="{SERIES}" target="_blank" rel="noopener">visit the series on Google for Education</a>.</p></div>
+      <div class="card"><h3>Want more badges?</h3><p>The full series has dozens of free sessions for teachers, leaders and support staff, each with its own badge. Most take 10 to 15 minutes, so you can fit one into a free period. <a href="{ALL_SESSIONS}" target="_blank" rel="noopener">Browse all sessions</a> or <a href="{LIBRARY}" target="_blank" rel="noopener">download the content library</a>.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="block tight">
+  <div class="container">
+    <div class="section-head"><h2>After the badges</h2><p>Where to go once you've collected a few.</p></div>
+    <div class="grid grid-3">
+      <a class="card workshop-card c-blue" href="{CERTS}" target="_blank" rel="noopener"><h3>Become a Google Certified Educator</h3><p>Take your skills further with Google's educator certifications, which give you a badge for your CV, portfolio or website.</p><span class="go">See the certifications &rarr;</span></a>
+      <a class="card workshop-card c-green" href="{COMMUNITIES}" target="_blank" rel="noopener"><h3>Join a Google community</h3><p>Connect with other educators using Google tools, share what you've built and pick up new ideas.</p><span class="go">Find a community &rarr;</span></a>
+      <a class="card workshop-card c-red" href="{SERIES}" target="_blank" rel="noopener"><h3>The series on Google for Education</h3><p>Google's home for the series, with how it works, who it's for and the latest sessions.</p><span class="go">Visit the series page &rarr;</span></a>
     </div>
   </div>
 </section>
@@ -125,6 +136,15 @@ def home():
     <div class="callout">
       <div><h2>Build your own interactive tool</h2><p>Pick from the lists, fill in a few blanks and copy a ready-made prompt into Gemini Canvas. Useful in the Vibe Coding workshop and any time after.</p></div>
       <a class="btn btn-light" href="prompt-builder.html">Open the Prompt Builder</a>
+    </div>
+  </div>
+</section>
+
+<section class="block tight">
+  <div class="container">
+    <div class="card progress-card">
+      <img src="assets/qr-code.png" alt="QR code linking to techntel4u.github.io/google-educator-series" width="140" height="140" style="border-radius:12px">
+      <div style="flex:1;min-width:220px"><h3>Open this site on your phone</h3><p>Scan the code to follow along on any device. The address is techntel4u.github.io/google-educator-series</p></div>
     </div>
   </div>
 </section>
@@ -183,10 +203,15 @@ def workshop(w):
     explore = "".join(f"""
         <li><a class="link-item" href="{href}"{' target="_blank" rel="noopener"' if href.startswith('http') else ''}><span class="ico">&rarr;</span><span><strong>{e(t)}</strong><span>{e(d)}</span></span></a></li>"""
                       for t, href, d in w["explore"])
-    series_links = f"""
-        <li><a class="link-item" href="{SERIES}" target="_blank" rel="noopener"><span class="ico">G</span><span><strong>Google AI Educator Series</strong><span>Google's home for the series, with every session and badge.</span></span></a></li>
-        <li><a class="link-item" href="{LIBRARY}" target="_blank" rel="noopener"><span class="ico">G</span><span><strong>Full content library (PDF)</strong><span>Every session in the series with its short link.</span></span></a></li>
-        <li><a class="link-item" href="{FAC_GUIDE}" target="_blank" rel="noopener"><span class="ico">G</span><span><strong>Facilitator guide (PDF)</strong><span>Run a session like this one with colleagues in your own school.</span></span></a></li>"""
+    series_links = "".join(f"""
+        <li><a class="link-item" href="{h}" target="_blank" rel="noopener"><span class="ico">G</span><span><strong>{t}</strong><span>{d}</span></span></a></li>"""
+        for t, h, d in [
+            ("All Google AI Educator Series sessions", ALL_SESSIONS, "Every session in the series, each with its own badge to earn."),
+            ("Gemini for Education", GEMINI_EDU, "What Gemini for Education includes and how schools use it."),
+            ("AI ideas for primary and secondary teachers", USE_CASES, "Google's collection of classroom use cases."),
+            ("Facilitator guide (PDF)", FAC_GUIDE, "Run a session like this one with colleagues in your own school."),
+            ("Frequently asked questions", FAQ, "Google's answers on sessions, badges and the Learning Centre."),
+        ])
     related = "".join(f"""
         <li><a class="link-item c-{BY_SLUG[s]['colour']}" href="{s}.html"><span class="ico">&rarr;</span><span><strong>{e(BY_SLUG[s]['title'])}</strong><span>{e(BY_SLUG[s]['summary'])}</span></span></a></li>"""
                       for s in w["related"])

@@ -17,6 +17,13 @@ LIBRARY = "https://services.google.com/fh/files/misc/google_ai_educator_series_g
 FAC_GUIDE = "https://services.google.com/fh/files/misc/google_ai_educator_series_k12_facilitator_guide.pdf"
 GEMINI_HELP = "https://support.google.com/gemini"
 NOTEBOOK = "https://notebooklm.google.com"
+ALL_SESSIONS = "https://educertifications.google/google-ai-educator-series"
+CERTS = "https://edu.google.com/intl/ALL_uk/learning-center/certifications/"
+GEMINI_EDU = "https://edu.google.com/intl/ALL_uk/ai/gemini-for-education/"
+NOTEBOOK_EDU = "https://edu.google.com/intl/ALL_uk/ai-gemini-notebook/"
+USE_CASES = "https://edu.google.com/intl/ALL_uk/resources/ai-for-k-12-educators/"
+COMMUNITIES = "https://edu.google.com/intl/ALL_uk/for-educators/communities/"
+FAQ = "https://edu.google.com/intl/ALL_uk/learning-center/frequently-asked-questions/"
 
 WORKSHOPS = [
  {
@@ -127,7 +134,7 @@ WORKSHOPS = [
     ("Create process-based assessments (goo.gle/ges19)", "https://goo.gle/ges19", "The higher education version of this idea, useful for sixth form."),
     ("Create rubrics for assessments (goo.gle/ges20)", "https://goo.gle/ges20", "Build clear marking criteria with Gemini."),
     ("Build interactive assessment tools, Advanced (goo.gle/ges117)", "https://goo.gle/ges117", "Turn your assessment into an interactive tool with Canvas."),
-    ("Gemini Notebook", NOTEBOOK, "Work with Gemini on your own sources."),
+    ("Gemini Notebook for education", NOTEBOOK_EDU, "Google's overview of Gemini Notebook for schools."),
   ],
   "related": ["vibe-coding", "problem-solving"],
  },
