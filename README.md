@@ -2,7 +2,7 @@
 
 Follow-along site for Google AI Educator Series workshops, delivered by Happy2Host Education.
 
-Live site: https://techntel4u.github.io/google-educator-series/
+Live site: https://techntel4u.github.io/Google-Educator-Series/ (short link: https://bit.ly/ges-cpd)
 
 ## Pages
 

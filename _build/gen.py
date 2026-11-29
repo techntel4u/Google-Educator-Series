@@ -143,8 +143,8 @@ def home():
 <section class="block tight">
   <div class="container">
     <div class="card progress-card">
-      <img src="assets/qr-code.png" alt="QR code linking to techntel4u.github.io/google-educator-series" width="140" height="140" style="border-radius:12px">
-      <div style="flex:1;min-width:220px"><h3>Open this site on your phone</h3><p>Scan the code to follow along on any device. The address is techntel4u.github.io/google-educator-series</p></div>
+      <img src="assets/qr-code.png" alt="QR code linking to bit.ly/ges-cpd" width="140" height="140" style="border-radius:12px">
+      <div style="flex:1;min-width:220px"><h3>Open this site on your phone</h3><p>Scan the code to follow along on any device. Or type bit.ly/ges-cpd into your browser.</p></div>
     </div>
   </div>
 </section>
