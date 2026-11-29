@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Design problem solving scenarios that encourage critical thinking | Google AI Educator Series</title>
+<meta name="description" content="Use Gemini Canvas to build layered scenarios with messy data and competing interests, where there&#x27;s no quick answer to look up.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="nav">
+  <div class="container nav-inner">
+    <a class="brand" href="../index.html"><span class="brand-dots" aria-hidden="true"><span></span><span></span><span></span><span></span></span>AI Educator Series</a>
+    <button class="nav-toggle" aria-expanded="false" aria-controls="nav-links">Menu</button>
+    <ul class="nav-links" id="nav-links"><li><a href="../index.html">Home</a></li><li><a href="../index.html#badges">My badges</a></li><li><a href="../workshops.html" aria-current="page">Workshops</a></li><li><a href="../prompt-builder.html">Build your own tool</a></li></ul>
+  </div>
+</header>
+<main id="main">
+
+<section class="hero small">
+  <div class="container">
+    <div class="crumbs"><a href="../workshops.html">Workshops</a></div>
+    <h1>Design problem solving scenarios that encourage critical thinking</h1>
+    <p class="lead">Use Gemini Canvas to build layered scenarios with messy data and competing interests, where there&#x27;s no quick answer to look up.</p>
+  </div>
+</section>
+<div class="container c-red">
+  <div class="tabs-bar">
+    <div class="tablist" role="tablist" aria-label="Workshop sections">
+      <button class="tab" role="tab" id="tab-follow" aria-controls="panel-follow" data-hash="follow" aria-selected="true">Follow along</button>
+      <button class="tab" role="tab" id="tab-badge" aria-controls="panel-badge" data-hash="badge" aria-selected="false" tabindex="-1">Badge to claim</button>
+      <button class="tab" role="tab" id="tab-explore" aria-controls="panel-explore" data-hash="explore" aria-selected="false" tabindex="-1">Keep exploring</button>
+    </div>
+  </div>
+
+  <section class="tabpanel" role="tabpanel" id="panel-follow" aria-labelledby="tab-follow" tabindex="0">
+    <div class="intro-card"><p>Real problems come with gaps in the data, people who want different things and no single right answer. You&#x27;ll build a scenario like that for your subject, then turn it into something students can explore in Canvas.</p><p>This links closely with metacognition: the last activity gives students questions about how they reached their decision.</p></div>
+    
+      <article class="activity">
+        <div class="activity-head"><div class="activity-num">1</div><div><h3>Build a messy scenario</h3><div class="time">About 8 minutes</div></div></div>
+        <p>Ask Gemini for a scenario with no clean answer.</p>
+        <div class="prompt">
+          <div class="prompt-label"><span>Prompt</span><button class="copy-btn" data-copy="p1">Copy</button></div>
+          <p class="prompt-text" id="p1">Create a realistic problem-solving scenario for <span class="blank">[YEAR GROUP]</span> <span class="blank">[SUBJECT]</span> students on <span class="blank">[TOPIC]</span>. Include at least three people or groups with competing interests, some information that is incomplete or contradictory, and a decision students must make and justify. There should be no single correct answer. Write it as a one-page brief.</p>
+        </div>
+      </article>
+      <article class="activity">
+        <div class="activity-head"><div class="activity-num">2</div><div><h3>Add messy data</h3><div class="time">About 6 minutes</div></div></div>
+        <p>Give students evidence to sift. Ask for a data set with the kinds of flaws real data has.</p>
+        <div class="prompt">
+          <div class="prompt-label"><span>Prompt</span><button class="copy-btn" data-copy="p2">Copy</button></div>
+          <p class="prompt-text" id="p2">Create a small data set to go with this scenario. Include a few missing values, one outlier, and one figure from a source with a clear interest in the outcome. Add a note for me, not students, explaining each problem in the data.</p>
+        </div>
+      </article>
+      <article class="activity">
+        <div class="activity-head"><div class="activity-num">3</div><div><h3>Turn it into an interactive scenario</h3><div class="time">About 12 minutes</div></div></div>
+        <p>Open Canvas and ask it to build the scenario as a tool students can work through.</p>
+        <div class="prompt">
+          <div class="prompt-label"><span>Prompt</span><button class="copy-btn" data-copy="p3">Copy</button></div>
+          <p class="prompt-text" id="p3">Build an interactive scenario called &quot;<span class="blank">[SCENARIO NAME]</span>&quot; based on the brief and data above. Students read the brief, open each stakeholder&#x27;s view, look at the data in a table and chart, then choose a decision. After they choose, show the likely consequences for each stakeholder and ask them to justify their choice in a text box. Keep the design clean, with large buttons that work on Chromebooks.</p>
+        </div><div class="tip"><span aria-hidden="true">&#9733;</span><span>Try the scenario yourself and make a decision you think is weak. Check the feedback still makes students think, rather than just telling them they&#x27;re wrong.</span></div>
+      </article>
+      <article class="activity">
+        <div class="activity-head"><div class="activity-num">4</div><div><h3>Add thinking questions</h3><div class="time">About 5 minutes</div></div></div>
+        <p>Finish with questions that make students reflect on how they decided.</p>
+        <div class="prompt">
+          <div class="prompt-label"><span>Prompt</span><button class="copy-btn" data-copy="p4">Copy</button></div>
+          <p class="prompt-text" id="p4">Write five metacognition questions students answer after making their decision. They should ask what evidence students trusted most and why, what they ignored, what would change their mind, and how a stakeholder who disagrees would argue back.</p>
+        </div>
+      </article>
+    <div class="callout c-red">
+      <div><h2>Finished the activities?</h2><p>Head to the badge tab, take the short quiz and claim your badge.</p></div>
+      <a class="btn btn-light" href="#badge" data-open-tab="badge">Claim your badge</a>
+    </div>
+  </section>
+
+  <section class="tabpanel" role="tabpanel" id="panel-badge" aria-labelledby="tab-badge" tabindex="0" hidden>
+    <div class="card" style="margin-bottom:20px">
+      <div class="badge-hero">
+        <div class="badge-emblem lg c-red" data-badge-id="ges11" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 3h4v2a2 2 0 104 0V3h3v7h-2a2 2 0 100 4h2v7h-7v-2a2 2 0 10-4 0v2H3v-7h2a2 2 0 100-4H3V3h7z"/></svg><span class="claimed-tick">&#10003;</span></div>
+        <div class="info">
+          <span class="pill">Pedagogical badge</span>
+          <h2>Design problem solving scenarios that encourage critical thinking</h2>
+          <p style="color:var(--text-2);margin:0 0 18px">Earn this Google badge by completing the session and passing its short quiz. It shows you can use Gemini Canvas to build layered scenarios with messy data and competing interests, where there&#x27;s no quick answer to look up.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="https://goo.gle/ges11" target="_blank" rel="noopener">Go to the badge</a>
+            <label class="claim-toggle"><input type="checkbox" data-claim="ges11"> I've claimed this badge</label>
+          </div>
+        </div>
+      </div>
+      <dl class="facts">
+        <div class="fact"><dt>Badge type</dt><dd>Pedagogical</dd></div>
+        <div class="fact"><dt>Who it's for</dt><dd>Designed with Years 10 to 13 in mind (US grades 9 to 12)</dd></div>
+        <div class="fact"><dt>Badge link</dt><dd><a href="https://goo.gle/ges11" target="_blank" rel="noopener">goo.gle/ges11</a></dd></div>
+      </dl>
+    </div>
+    <div class="card">
+      <h3 style="margin-bottom:18px">How to claim it</h3>
+      <ol class="claim-steps">
+        <li><strong>Finish the activities</strong>The quiz checks the ideas from the session, so do the follow-along tasks first.</li>
+        <li><strong>Open the badge page</strong>Use the Go to the badge button. It opens Google's page for this session, where you can also revisit the content later.</li>
+        <li><strong>Take the short quiz</strong>It only takes a few minutes. You can try again if you don't pass first time.</li>
+        <li><strong>Claim and share</strong>Download your badge and add it to your LinkedIn profile or email signature.</li>
+        <li><strong>Tick it off here</strong>Tick the box above to add it to your collection on the <a href="../index.html#badges">My badges</a> page.</li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="tabpanel" role="tabpanel" id="panel-explore" aria-labelledby="tab-explore" tabindex="0" hidden>
+    <div class="link-group">
+      <h3>Useful links for this workshop</h3>
+      <ul class="link-list">
+        <li><a class="link-item" href="https://goo.gle/ges10" target="_blank" rel="noopener"><span class="ico">&rarr;</span><span><strong>Build student inquiry skills (goo.gle/ges10)</strong><span>A related badge on helping students ask better questions.</span></span></a></li>
+        <li><a class="link-item" href="https://goo.gle/ges45" target="_blank" rel="noopener"><span class="ico">&rarr;</span><span><strong>Active problem-solving (goo.gle/ges45)</strong><span>How Gemini&#x27;s Guided Learning supports students through hard problems.</span></span></a></li>
+        <li><a class="link-item" href="https://goo.gle/ges17" target="_blank" rel="noopener"><span class="ico">&rarr;</span><span><strong>Generate tailored scenarios (goo.gle/ges17)</strong><span>The higher education version, handy for sixth form and vocational courses.</span></span></a></li>
+        <li><a class="link-item" href="../prompt-builder.html"><span class="ico">&rarr;</span><span><strong>Prompt Builder</strong><span>Use the Scenario with choices tool type.</span></span></a></li>
+      </ul>
+      <h3>More from the series</h3>
+      <ul class="link-list">
+        <li><a class="link-item" href="https://edu.google.com/intl/ALL_uk/learning-center/google-ai-educator-series/" target="_blank" rel="noopener"><span class="ico">G</span><span><strong>Google AI Educator Series</strong><span>Google's home for the series, with every session and badge.</span></span></a></li>
+        <li><a class="link-item" href="https://services.google.com/fh/files/misc/google_ai_educator_series_ges_content_library.pdf" target="_blank" rel="noopener"><span class="ico">G</span><span><strong>Full content library (PDF)</strong><span>Every session in the series with its short link.</span></span></a></li>
+        <li><a class="link-item" href="https://services.google.com/fh/files/misc/google_ai_educator_series_k12_facilitator_guide.pdf" target="_blank" rel="noopener"><span class="ico">G</span><span><strong>Facilitator guide (PDF)</strong><span>Run a session like this one with colleagues in your own school.</span></span></a></li>
+      </ul>
+      <h3>Next workshops to try</h3>
+      <ul class="link-list">
+        <li><a class="link-item c-green" href="vibe-coding.html"><span class="ico">&rarr;</span><span><strong>Introduction to Vibe Coding with Gemini</strong><span>Describe a tool in plain English and Gemini Canvas builds it. No coding knowledge needed.</span></span></a></li>
+        <li><a class="link-item c-green" href="lesson-plan.html"><span class="ico">&rarr;</span><span><strong>Create a lesson plan and supporting materials</strong><span>Use Gemini Canvas to build a lesson that gets students checking claims, weighing up sources and spotting bias.</span></span></a></li>
+      </ul>
+    </div>
+  </section>
+</div>
+
+</main>
+<footer>
+  <div class="container">
+    <span>&copy; 2026 Happy2Host Education. Delivered as part of the Google AI Educator Series.</span>
+    <span><a href="mailto:hello@happy2host.education">hello@happy2host.education</a></span>
+  </div>
+</footer>
+<script src="../js/main.js"></script>
+</body>
+</html>

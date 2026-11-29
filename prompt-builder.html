@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Build your own interactive tool | Google AI Educator Series</title>
+<meta name="description" content="Fill in the blanks to write a Gemini Canvas prompt for an interactive tool for your subject.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="nav">
+  <div class="container nav-inner">
+    <a class="brand" href="index.html"><span class="brand-dots" aria-hidden="true"><span></span><span></span><span></span><span></span></span>AI Educator Series</a>
+    <button class="nav-toggle" aria-expanded="false" aria-controls="nav-links">Menu</button>
+    <ul class="nav-links" id="nav-links"><li><a href="index.html">Home</a></li><li><a href="index.html#badges">My badges</a></li><li><a href="workshops.html">Workshops</a></li><li><a href="prompt-builder.html" aria-current="page">Build your own tool</a></li></ul>
+  </div>
+</header>
+<main id="main">
+
+<section class="hero small">
+  <div class="container">
+    <span class="eyebrow">Prompt Builder</span>
+    <h1>Build your own interactive tool</h1>
+    <p class="lead">Pick from the lists and fill in a few blanks. You'll get a ready-made prompt to paste into Gemini Canvas, which builds the tool for you.</p>
+  </div>
+</section>
+<div class="container">
+  <div class="tabs-bar">
+    <div class="tablist" role="tablist" aria-label="Who the tool is for">
+      <button class="tab" role="tab" id="tab-student" aria-controls="panel-student" data-hash="student" aria-selected="true">A tool for students</button>
+      <button class="tab" role="tab" id="tab-teacher" aria-controls="panel-teacher" data-hash="teacher" aria-selected="false" tabindex="-1">A tool for me</button>
+      <button class="tab" role="tab" id="tab-improve" aria-controls="panel-improve" data-hash="improve" aria-selected="false" tabindex="-1">Improve it</button>
+    </div>
+  </div>
+  <section class="tabpanel" role="tabpanel" id="panel-student" aria-labelledby="tab-student" tabindex="0">
+    <div class="builder">
+      <form class="form-card" id="student-form" onsubmit="return false">
+        <h2>Describe your tool</h2>
+        <p>Fill in as much as you can. Anything you leave blank is left out of the prompt.</p>
+        <div class="field"><span class="label">Start from an example</span><div class="examples">
+          <button type="button" class="btn btn-outline" data-example="maths">Maths</button>
+          <button type="button" class="btn btn-outline" data-example="history">History</button>
+          <button type="button" class="btn btn-outline" data-example="geography">Geography</button>
+          <button type="button" class="btn btn-outline" data-example="science">Science</button>
+        </div></div>
+
+        <fieldset><legend><span class="n">1</span>The tool</legend>
+          <div class="field"><label for="toolType">Tool type</label><select id="toolType"><option value="">Choose a tool type...</option><option value="Slider simulator">Slider simulator (cause and effect, changing variables)</option><option value="Drag and drop sorter">Drag and drop sorter (sorting, sequencing, matching)</option><option value="Labelled diagram explorer">Labelled diagram explorer (parts of a system or structure)</option><option value="Interactive timeline">Interactive timeline (chronology, change over time)</option><option value="Practice quiz with hints">Practice quiz with hints (retrieval practice, exam questions)</option><option value="Scenario with choices">Scenario with choices (decisions, ethics, consequences)</option><option value="Interactive graph">Interactive graph (data, patterns, relationships)</option><option value="Text explorer">Text explorer (language analysis, vocabulary)</option><option value="Flashcards or memory game">Flashcards or memory game (key terms, languages)</option><option value="Classroom utility">Classroom utility (name picker, timer, routines)</option><option value="__other">Something else</option></select></div>
+          <div class="field" id="toolTypeOtherWrap" hidden><label for="toolTypeOther">Describe the tool type</label><input type="text" id="toolTypeOther" placeholder="e.g. virtual microscope" autocomplete="off"></div>
+          <div class="field"><label for="toolName">Tool name<span class="hint">A short, catchy title students will see</span></label><input type="text" id="toolName" placeholder="e.g. Photosynthesis Explorer" autocomplete="off"></div>
+        </fieldset>
+
+        <fieldset><legend><span class="n">2</span>Who it's for</legend>
+          <div class="row-2">
+            <div class="field"><label for="yearGroup">Year group</label><select id="yearGroup"><option value="">Choose...</option><option>Reception</option><option>Year 1</option><option>Year 2</option><option>Year 3</option><option>Year 4</option><option>Year 5</option><option>Year 6</option><option>Year 7</option><option>Year 8</option><option>Year 9</option><option>Year 10</option><option>Year 11</option><option>Year 12</option><option>Year 13</option><option>Adult learners</option></select></div>
+            <div class="field"><label for="age">Reading age<span class="hint">Filled in for you. Lower it for weaker readers.</span></label><input type="text" id="age" placeholder="e.g. 12" autocomplete="off"></div>
+          </div>
+          <div class="row-2">
+            <div class="field"><label for="subject">Subject</label><input type="text" id="subject" list="subjects" placeholder="e.g. Biology" autocomplete="off"><datalist id="subjects"><option value="Art"><option value="Biology"><option value="Business"><option value="Chemistry"><option value="Computing"><option value="Design and Technology"><option value="Drama"><option value="English"><option value="English Literature"><option value="French"><option value="Geography"><option value="History"><option value="Maths"><option value="Music"><option value="Panjabi"><option value="PE"><option value="Physics"><option value="PSHE"><option value="Religious Studies"><option value="Science"><option value="Sociology"><option value="Psychology"><option value="Spanish"></datalist></div>
+            <div class="field"><label for="topic">Topic</label><input type="text" id="topic" placeholder="e.g. photosynthesis" autocomplete="off"></div>
+          </div>
+        </fieldset>
+
+        <fieldset><legend><span class="n">3</span>The learning</legend>
+          <div class="field"><label for="keyIdea">The key idea students should understand</label><textarea id="keyIdea" placeholder="e.g. plants need the right amount of light, water and carbon dioxide to grow well"></textarea></div>
+          <div class="field"><label for="misconception">A common mistake students make<span class="hint">Optional, but it helps Gemini build better feedback</span></label><textarea id="misconception" placeholder="e.g. thinking more of everything is always better"></textarea></div>
+        </fieldset>
+
+        <fieldset><legend><span class="n">4</span>What happens on screen</legend>
+          <div class="field"><label for="doText">What students do</label><textarea id="doText" placeholder="e.g. change the amount of sunlight, water and CO2"></textarea></div>
+          <div class="field"><span class="label">Using</span><div class="chips"><label class="chip"><input type="checkbox" name="controls" value="sliders"><span>sliders</span></label><label class="chip"><input type="checkbox" name="controls" value="buttons"><span>buttons</span></label><label class="chip"><input type="checkbox" name="controls" value="drag and drop cards"><span>drag and drop cards</span></label><label class="chip"><input type="checkbox" name="controls" value="dropdown menus"><span>dropdown menus</span></label><label class="chip"><input type="checkbox" name="controls" value="a text box to type answers"><span>a text box to type answers</span></label><label class="chip"><input type="checkbox" name="controls" value="clicking on parts of a diagram"><span>clicking on parts of a diagram</span></label><label class="chip"><input type="checkbox" name="controls" value="a predict box before they test"><span>a predict box before they test</span></label></div></div>
+          <div class="field"><label for="seeText">What students see</label><textarea id="seeText" placeholder="e.g. an animated plant that grows taller and greener near the best levels, and wilts when levels are too low or too high"></textarea></div>
+          <div class="field"><label for="explainText">Live explanation<span class="hint">Optional</span></label><input type="text" id="explainText" placeholder="e.g. a short sentence underneath explaining what is happening and why" autocomplete="off"></div>
+        </fieldset>
+
+        <fieldset><legend><span class="n">5</span>Feedback and checking</legend>
+          <div class="field"><label for="feedbackStyle">Feedback that...</label><select id="feedbackStyle"><option value="">No feedback needed</option><option>explains why the answer is right or wrong, not only which it is</option><option>gives a hint first and shows the answer only on the second try</option><option>names the misconception if a student falls into it</option><option>points students back to the part of the tool worth looking at again</option><option>encourages them, with no timers or leaderboards</option></select></div>
+          <div class="field"><label for="learningCheck">Finish with...</label><select id="learningCheck"><option value="">Nothing extra, the tool is the activity</option><option>three multiple-choice questions on what they explored</option><option>a predict, test and explain step</option><option>a reflection box with the sentence starter &quot;I noticed that...&quot;</option><option>an exam-style question with a mark scheme they can reveal</option></select></div>
+        </fieldset>
+
+        <fieldset><legend><span class="n">6</span>Design and support</legend>
+          <div class="field"><label for="examBoard">Exam board terms</label><select id="examBoard"><option value="">Not needed</option><option>AQA</option><option>Pearson Edexcel</option><option>OCR</option><option>WJEC Eduqas</option><option>CCEA</option><option>Cambridge</option><option>IB</option></select></div>
+          <div class="field"><span class="label">Support options</span><div class="chips"><label class="chip"><input type="checkbox" name="support" value="readaloud"><span>Read aloud button</span></label><label class="chip"><input type="checkbox" name="support" value="dyslexia"><span>Dyslexia-friendly</span></label><label class="chip"><input type="checkbox" name="support" value="keywords"><span>Key words box</span></label><label class="chip"><input type="checkbox" name="support" value="levels"><span>Core and Challenge levels</span></label><label class="chip"><input type="checkbox" name="support" value="contrast"><span>High contrast</span></label><label class="chip"><input type="checkbox" name="support" value="worked"><span>Worked example</span></label></div></div>
+          <div class="field"><span class="label">Works on</span><div class="chips"><label class="chip"><input type="checkbox" name="device" value="Chromebooks"><span>Chromebooks</span></label><label class="chip"><input type="checkbox" name="device" value="iPads or tablets"><span>iPads or tablets</span></label><label class="chip"><input type="checkbox" name="device" value="the classroom display"><span>the classroom display</span></label><label class="chip"><input type="checkbox" name="device" value="phones"><span>phones</span></label></div></div>
+        </fieldset>
+        <button type="button" class="btn btn-outline" id="student-clear">Clear the form</button>
+      </form>
+      <aside class="output-card" aria-live="polite">
+        <h2>Your prompt</h2>
+        <p class="sub">Builds as you type. Yellow parts still need filling in.</p>
+        <div class="output-text" id="output-student"></div>
+        <div class="output-actions">
+          <button class="btn btn-light" id="copy-student" type="button">Copy prompt</button>
+          <a class="btn btn-ghost" href="https://gemini.google.com" target="_blank" rel="noopener">Open Gemini</a>
+        </div>
+        <p class="meter" id="meter-student"></p>
+        <p class="meter">In Gemini, choose Canvas from the tools menu before you paste.</p>
+      </aside>
+    </div>
+    <div class="section-head" style="margin-top:48px"><h2>Not sure which tool type?</h2><p>Here's what each one does best.</p></div>
+    <div class="grid grid-3"><div class="card"><h3>Slider simulator</h3><p>Good for cause and effect, changing variables.</p></div><div class="card"><h3>Drag and drop sorter</h3><p>Good for sorting, sequencing, matching.</p></div><div class="card"><h3>Labelled diagram explorer</h3><p>Good for parts of a system or structure.</p></div><div class="card"><h3>Interactive timeline</h3><p>Good for chronology, change over time.</p></div><div class="card"><h3>Practice quiz with hints</h3><p>Good for retrieval practice, exam questions.</p></div><div class="card"><h3>Scenario with choices</h3><p>Good for decisions, ethics, consequences.</p></div><div class="card"><h3>Interactive graph</h3><p>Good for data, patterns, relationships.</p></div><div class="card"><h3>Text explorer</h3><p>Good for language analysis, vocabulary.</p></div><div class="card"><h3>Flashcards or memory game</h3><p>Good for key terms, languages.</p></div><div class="card"><h3>Classroom utility</h3><p>Good for name picker, timer, routines.</p></div></div>
+  </section>
+  <section class="tabpanel" role="tabpanel" id="panel-teacher" aria-labelledby="tab-teacher" tabindex="0" hidden>
+    <div class="builder">
+      <form class="form-card" id="teacher-form" onsubmit="return false">
+        <h2>Describe your teacher tool</h2>
+        <p>Tools you use yourself to save planning time. They take something you paste in and give something back.</p>
+        <fieldset><legend><span class="n">1</span>The tool</legend>
+          <div class="field"><label for="tName">Tool name</label><input type="text" id="tName" placeholder="e.g. Reading Level Adapter" autocomplete="off"></div>
+          <div class="field"><label for="tWho">Who uses it</label><select id="tWho"><option value="">Choose...</option><option>teachers</option><option>teachers in my department</option><option>teaching assistants</option><option>me</option></select></div>
+        </fieldset>
+        <fieldset><legend><span class="n">2</span>What goes in</legend>
+          <div class="field"><label for="tInput">It should have...</label><input type="text" id="tInput" placeholder="e.g. a text box where I can paste in a passage of writing" autocomplete="off"></div>
+          <div class="field"><label for="tButton">Button label</label><input type="text" id="tButton" placeholder="e.g. Adapt this text" autocomplete="off"></div>
+        </fieldset>
+        <fieldset><legend><span class="n">3</span>What comes out</legend>
+          <div class="field"><label for="tIdea">Pick an idea, or write your own below</label><select id="tIdea"><option value="">Choose an idea...</option><option>rewrite the passage in three versions: simplified, at the original level, and more challenging</option><option>turn a list of key terms into a matching activity</option><option>write five exit ticket questions that get harder as they go</option><option>give feedback on a student answer against my criteria, as what went well and one next step</option><option>build a retrieval quiz mixing this topic with last term&#x27;s topics</option></select></div>
+          <div class="field"><label for="tDoes">When I press the button, it should...</label><textarea id="tDoes" placeholder="e.g. rewrite the passage into three versions"></textarea></div>
+          <div class="field"><label for="tLayout">Show the results as</label><select id="tLayout"><option value="">Choose...</option><option>three columns side by side</option><option>a numbered list</option><option>cards</option><option>a printable sheet</option></select></div>
+          <div class="field"><label for="tExtra">For each result, also...<span class="hint">Optional</span></label><input type="text" id="tExtra" placeholder="e.g. generate two short comprehension questions" autocomplete="off"></div>
+          <div class="field"><span class="label">Add buttons to</span><div class="chips"><label class="chip"><input type="checkbox" name="tFinish" value="copy everything"><span>copy everything</span></label><label class="chip"><input type="checkbox" name="tFinish" value="print"><span>print</span></label><label class="chip"><input type="checkbox" name="tFinish" value="start again"><span>start again</span></label></div></div>
+        </fieldset>
+        <button type="button" class="btn btn-outline" id="teacher-clear">Clear the form</button>
+      </form>
+      <aside class="output-card" aria-live="polite">
+        <h2>Your prompt</h2>
+        <p class="sub">Builds as you type. Yellow parts still need filling in.</p>
+        <div class="output-text" id="output-teacher"></div>
+        <div class="output-actions">
+          <button class="btn btn-light" id="copy-teacher" type="button">Copy prompt</button>
+          <a class="btn btn-ghost" href="https://gemini.google.com" target="_blank" rel="noopener">Open Gemini</a>
+        </div>
+        <p class="meter" id="meter-teacher"></p>
+        <p class="meter">In Gemini, choose Canvas from the tools menu before you paste.</p>
+      </aside>
+    </div>
+  </section>
+  <section class="tabpanel" role="tabpanel" id="panel-improve" aria-labelledby="tab-improve" tabindex="0" hidden>
+    <div class="intro-card c-blue"><p>Canvas rarely gets everything right first time, and that's normal. Try your tool the way a student would, then ask for one change at a time and test again after each one.</p><p>If a change breaks something, ask Gemini to undo the last change rather than starting again.</p></div>
+    
+        <div class="prompt"><div class="prompt-label"><span>Follow-up 1</span><button class="copy-btn" data-copy="fu1">Copy</button></div><p class="prompt-text" id="fu1">Make all the text and buttons bigger so it&#x27;s readable on the classroom display.</p></div>
+        <div class="prompt"><div class="prompt-label"><span>Follow-up 2</span><button class="copy-btn" data-copy="fu2">Copy</button></div><p class="prompt-text" id="fu2">The <span class="blank">[SLIDER OR BUTTON]</span> doesn&#x27;t update the <span class="blank">[DIAGRAM OR CHART]</span>. Fix it so it changes straight away.</p></div>
+        <div class="prompt"><div class="prompt-label"><span>Follow-up 3</span><button class="copy-btn" data-copy="fu3">Copy</button></div><p class="prompt-text" id="fu3">Add a reset button that puts everything back to the start.</p></div>
+        <div class="prompt"><div class="prompt-label"><span>Follow-up 4</span><button class="copy-btn" data-copy="fu4">Copy</button></div><p class="prompt-text" id="fu4">Add a harder level for students who finish early.</p></div>
+        <div class="prompt"><div class="prompt-label"><span>Follow-up 5</span><button class="copy-btn" data-copy="fu5">Copy</button></div><p class="prompt-text" id="fu5">Rewrite the instructions in shorter sentences for students with a lower reading age.</p></div>
+        <div class="prompt"><div class="prompt-label"><span>Follow-up 6</span><button class="copy-btn" data-copy="fu6">Copy</button></div><p class="prompt-text" id="fu6">Change the colours to <span class="blank">[SCHOOL COLOURS]</span> and add a title bar with the tool name.</p></div>
+        <div class="prompt"><div class="prompt-label"><span>Follow-up 7</span><button class="copy-btn" data-copy="fu7">Copy</button></div><p class="prompt-text" id="fu7">Check it works on a phone held upright and on a tablet, and fix anything that overlaps.</p></div>
+        <div class="prompt"><div class="prompt-label"><span>Follow-up 8</span><button class="copy-btn" data-copy="fu8">Copy</button></div><p class="prompt-text" id="fu8">Add a teacher notes button that explains how to use this in a lesson.</p></div>
+  </section>
+</div>
+<script>window.SUPPORT_TEXT = {"readaloud": "Add a read aloud button that reads the on-screen text", "dyslexia": "Use a dyslexia-friendly font, a cream background and short lines of text", "keywords": "Add a key words box with simple definitions", "levels": "Offer two levels, Core and Challenge, that students can switch between", "contrast": "Use high-contrast colours and never rely on colour alone to show right or wrong", "worked": "Include a worked example students can open before they start"};</script>
+<script src="js/builder.js" defer></script>
+
+</main>
+<footer>
+  <div class="container">
+    <span>&copy; 2026 Happy2Host Education. Delivered as part of the Google AI Educator Series.</span>
+    <span><a href="mailto:hello@happy2host.education">hello@happy2host.education</a></span>
+  </div>
+</footer>
+<script src="js/main.js"></script>
+</body>
+</html>

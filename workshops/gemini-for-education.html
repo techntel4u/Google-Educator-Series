@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Introduction to Gemini for Education | Google AI Educator Series</title>
+<meta name="description" content="Let Gemini take on the heavy lifting in planning, such as scaffolds and analogies, so you have more time for what already works.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="nav">
+  <div class="container nav-inner">
+    <a class="brand" href="../index.html"><span class="brand-dots" aria-hidden="true"><span></span><span></span><span></span><span></span></span>AI Educator Series</a>
+    <button class="nav-toggle" aria-expanded="false" aria-controls="nav-links">Menu</button>
+    <ul class="nav-links" id="nav-links"><li><a href="../index.html">Home</a></li><li><a href="../index.html#badges">My badges</a></li><li><a href="../workshops.html" aria-current="page">Workshops</a></li><li><a href="../prompt-builder.html">Build your own tool</a></li></ul>
+  </div>
+</header>
+<main id="main">
+
+<section class="hero small">
+  <div class="container">
+    <div class="crumbs"><a href="../workshops.html">Workshops</a></div>
+    <h1>Introduction to Gemini for Education</h1>
+    <p class="lead">Let Gemini take on the heavy lifting in planning, such as scaffolds and analogies, so you have more time for what already works.</p>
+  </div>
+</section>
+<div class="container c-blue">
+  <div class="tabs-bar">
+    <div class="tablist" role="tablist" aria-label="Workshop sections">
+      <button class="tab" role="tab" id="tab-follow" aria-controls="panel-follow" data-hash="follow" aria-selected="true">Follow along</button>
+      <button class="tab" role="tab" id="tab-badge" aria-controls="panel-badge" data-hash="badge" aria-selected="false" tabindex="-1">Badge to claim</button>
+      <button class="tab" role="tab" id="tab-explore" aria-controls="panel-explore" data-hash="explore" aria-selected="false" tabindex="-1">Keep exploring</button>
+    </div>
+  </div>
+
+  <section class="tabpanel" role="tabpanel" id="panel-follow" aria-labelledby="tab-follow" tabindex="0">
+    <div class="intro-card"><p>This session looks at the jobs that eat your planning time and hands some of them to Gemini. You&#x27;ll build a scaffold and an analogy for a topic you teach, then learn to talk back to Gemini until the result is right.</p><p>Have a topic from your next fortnight of teaching in mind before you start.</p></div>
+    
+      <article class="activity">
+        <div class="activity-head"><div class="activity-num">1</div><div><h3>Open Gemini and get set up</h3><div class="time">About 3 minutes</div></div></div>
+        <ol><li>Go to <a href="https://gemini.google.com" target="_blank" rel="noopener">gemini.google.com</a>.</li><li>Check you are signed in with your school Google account. Your initial or photo appears in the top right corner.</li><li>Start a new chat.</li></ol><div class="tip"><span aria-hidden="true">&#9733;</span><span>Use your school account, not a personal one. Gemini for Education gives you extra data protection when you are signed in through school.</span></div>
+      </article>
+      <article class="activity">
+        <div class="activity-head"><div class="activity-num">2</div><div><h3>Find your bottleneck</h3><div class="time">About 5 minutes</div></div></div>
+        <p>Tell Gemini where your planning time goes and ask for ideas. Replace the parts in brackets.</p>
+        <div class="prompt">
+          <div class="prompt-label"><span>Prompt</span><button class="copy-btn" data-copy="p1">Copy</button></div>
+          <p class="prompt-text" id="p1">I teach <span class="blank">[SUBJECT]</span> to <span class="blank">[YEAR GROUP]</span>. The part of planning that takes me longest is <span class="blank">[TASK, e.g. making differentiated worksheets]</span>. Suggest ways Gemini could take on some of that work, with an example prompt for each one.</p>
+        </div>
+      </article>
+      <article class="activity">
+        <div class="activity-head"><div class="activity-num">3</div><div><h3>Build a scaffold</h3><div class="time">About 8 minutes</div></div></div>
+        <p>Pick a task students often find hard to start. Ask Gemini for a scaffold you could hand out tomorrow.</p>
+        <div class="prompt">
+          <div class="prompt-label"><span>Prompt</span><button class="copy-btn" data-copy="p2">Copy</button></div>
+          <p class="prompt-text" id="p2">Act as an experienced <span class="blank">[SUBJECT]</span> teacher. My <span class="blank">[YEAR GROUP]</span> class is working on <span class="blank">[TASK]</span>. Create a step-by-step scaffold that helps them get started, with sentence starters for each step and a short checklist they can tick off. Keep the language suitable for a <span class="blank">[AGE]</span>-year-old.</p>
+        </div>
+      </article>
+      <article class="activity">
+        <div class="activity-head"><div class="activity-num">4</div><div><h3>Explain it with an analogy</h3><div class="time">About 5 minutes</div></div></div>
+        <p>Analogies help students hold on to abstract ideas. Ask for several and pick the one that fits your class.</p>
+        <div class="prompt">
+          <div class="prompt-label"><span>Prompt</span><button class="copy-btn" data-copy="p3">Copy</button></div>
+          <p class="prompt-text" id="p3">Give me four different analogies to explain <span class="blank">[CONCEPT]</span> to <span class="blank">[YEAR GROUP]</span> students. For each one, say where the analogy breaks down so I can point that out to the class.</p>
+        </div>
+      </article>
+      <article class="activity">
+        <div class="activity-head"><div class="activity-num">5</div><div><h3>Talk back to Gemini</h3><div class="time">About 5 minutes</div></div></div>
+        <p>The first answer is a draft. Reply in the same chat to shape it. Try one or two of these follow-ups on your scaffold.</p>
+        <div class="prompt">
+          <div class="prompt-label"><span>Prompt 1</span><button class="copy-btn" data-copy="p4">Copy</button></div>
+          <p class="prompt-text" id="p4">Make it shorter and put the steps in a table.</p>
+        </div>
+        <div class="prompt">
+          <div class="prompt-label"><span>Prompt 2</span><button class="copy-btn" data-copy="p5">Copy</button></div>
+          <p class="prompt-text" id="p5">Rewrite this for a student with a reading age of <span class="blank">[AGE]</span>.</p>
+        </div>
+        <div class="prompt">
+          <div class="prompt-label"><span>Prompt 3</span><button class="copy-btn" data-copy="p6">Copy</button></div>
+          <p class="prompt-text" id="p6">Add a challenge question for students who finish early.</p>
+        </div>
+        <div class="prompt">
+          <div class="prompt-label"><span>Prompt 4</span><button class="copy-btn" data-copy="p7">Copy</button></div>
+          <p class="prompt-text" id="p7">Change the examples so they link to <span class="blank">[LOCAL CONTEXT OR STUDENT INTEREST]</span>.</p>
+        </div><div class="tip"><span aria-hidden="true">&#9733;</span><span>A good prompt usually says who Gemini should act as, what the task is, who it&#x27;s for and what format you want back.</span></div>
+      </article>
+    <div class="callout c-blue">
+      <div><h2>Finished the activities?</h2><p>Head to the badge tab, take the short quiz and claim your badge.</p></div>
+      <a class="btn btn-light" href="#badge" data-open-tab="badge">Claim your badge</a>
+    </div>
+  </section>
+
+  <section class="tabpanel" role="tabpanel" id="panel-badge" aria-labelledby="tab-badge" tabindex="0" hidden>
+    <div class="card" style="margin-bottom:20px">
+      <div class="badge-hero">
+        <div class="badge-emblem lg c-blue" data-badge-id="ges1" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2c.6 4.8 2.2 6.9 7 8-4.8 1.1-6.4 3.2-7 8-.6-4.8-2.2-6.9-7-8 4.8-1.1 6.4-3.2 7-8z"/><path d="M19 17l.5 2 2 .5-2 .5-.5 2-.5-2-2-.5 2-.5z"/></svg><span class="claimed-tick">&#10003;</span></div>
+        <div class="info">
+          <span class="pill">Foundational badge</span>
+          <h2>Introduction to Gemini for Education</h2>
+          <p style="color:var(--text-2);margin:0 0 18px">Earn this Google badge by completing the session and passing its short quiz. It shows you can let Gemini take on the heavy lifting in planning, such as scaffolds and analogies, so you have more time for what already works.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="https://goo.gle/ges1" target="_blank" rel="noopener">Go to the badge</a>
+            <label class="claim-toggle"><input type="checkbox" data-claim="ges1"> I've claimed this badge</label>
+          </div>
+        </div>
+      </div>
+      <dl class="facts">
+        <div class="fact"><dt>Badge type</dt><dd>Foundational</dd></div>
+        <div class="fact"><dt>Who it's for</dt><dd>All phases</dd></div>
+        <div class="fact"><dt>Badge link</dt><dd><a href="https://goo.gle/ges1" target="_blank" rel="noopener">goo.gle/ges1</a></dd></div>
+      </dl>
+    </div>
+    <div class="card">
+      <h3 style="margin-bottom:18px">How to claim it</h3>
+      <ol class="claim-steps">
+        <li><strong>Finish the activities</strong>The quiz checks the ideas from the session, so do the follow-along tasks first.</li>
+        <li><strong>Open the badge page</strong>Use the Go to the badge button. It opens Google's page for this session, where you can also revisit the content later.</li>
+        <li><strong>Take the short quiz</strong>It only takes a few minutes. You can try again if you don't pass first time.</li>
+        <li><strong>Claim and share</strong>Download your badge and add it to your LinkedIn profile or email signature.</li>
+        <li><strong>Tick it off here</strong>Tick the box above to add it to your collection on the <a href="../index.html#badges">My badges</a> page.</li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="tabpanel" role="tabpanel" id="panel-explore" aria-labelledby="tab-explore" tabindex="0" hidden>
+    <div class="link-group">
+      <h3>Useful links for this workshop</h3>
+      <ul class="link-list">
+        <li><a class="link-item" href="https://gemini.google.com" target="_blank" rel="noopener"><span class="ico">&rarr;</span><span><strong>Gemini</strong><span>Open Gemini with your school account.</span></span></a></li>
+        <li><a class="link-item" href="https://support.google.com/gemini" target="_blank" rel="noopener"><span class="ico">&rarr;</span><span><strong>Gemini Help Centre</strong><span>Google&#x27;s guides to Gemini features and settings.</span></span></a></li>
+        <li><a class="link-item" href="https://goo.gle/ges2" target="_blank" rel="noopener"><span class="ico">&rarr;</span><span><strong>Introduction to Gemini Notebook (goo.gle/ges2)</strong><span>Another foundational badge, on working with your own sources.</span></span></a></li>
+        <li><a class="link-item" href="https://goo.gle/ges60" target="_blank" rel="noopener"><span class="ico">&rarr;</span><span><strong>Create classroom-ready instructional materials (goo.gle/ges60)</strong><span>A follow-on badge for turning ideas into finished resources.</span></span></a></li>
+      </ul>
+      <h3>More from the series</h3>
+      <ul class="link-list">
+        <li><a class="link-item" href="https://edu.google.com/intl/ALL_uk/learning-center/google-ai-educator-series/" target="_blank" rel="noopener"><span class="ico">G</span><span><strong>Google AI Educator Series</strong><span>Google's home for the series, with every session and badge.</span></span></a></li>
+        <li><a class="link-item" href="https://services.google.com/fh/files/misc/google_ai_educator_series_ges_content_library.pdf" target="_blank" rel="noopener"><span class="ico">G</span><span><strong>Full content library (PDF)</strong><span>Every session in the series with its short link.</span></span></a></li>
+        <li><a class="link-item" href="https://services.google.com/fh/files/misc/google_ai_educator_series_k12_facilitator_guide.pdf" target="_blank" rel="noopener"><span class="ico">G</span><span><strong>Facilitator guide (PDF)</strong><span>Run a session like this one with colleagues in your own school.</span></span></a></li>
+      </ul>
+      <h3>Next workshops to try</h3>
+      <ul class="link-list">
+        <li><a class="link-item c-green" href="vibe-coding.html"><span class="ico">&rarr;</span><span><strong>Introduction to Vibe Coding with Gemini</strong><span>Describe a tool in plain English and Gemini Canvas builds it. No coding knowledge needed.</span></span></a></li>
+        <li><a class="link-item c-blue" href="adapt-materials.html"><span class="ico">&rarr;</span><span><strong>Adapt (level) materials to meet student needs</strong><span>Create differentiated versions of your materials for students working at different levels, with a focus on SEN.</span></span></a></li>
+      </ul>
+    </div>
+  </section>
+</div>
+
+</main>
+<footer>
+  <div class="container">
+    <span>&copy; 2026 Happy2Host Education. Delivered as part of the Google AI Educator Series.</span>
+    <span><a href="mailto:hello@happy2host.education">hello@happy2host.education</a></span>
+  </div>
+</footer>
+<script src="../js/main.js"></script>
+</body>
+</html>

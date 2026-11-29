@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Create a lesson plan and supporting materials | Google AI Educator Series</title>
+<meta name="description" content="Use Gemini Canvas to build a lesson that gets students checking claims, weighing up sources and spotting bias.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="nav">
+  <div class="container nav-inner">
+    <a class="brand" href="../index.html"><span class="brand-dots" aria-hidden="true"><span></span><span></span><span></span><span></span></span>AI Educator Series</a>
+    <button class="nav-toggle" aria-expanded="false" aria-controls="nav-links">Menu</button>
+    <ul class="nav-links" id="nav-links"><li><a href="../index.html">Home</a></li><li><a href="../index.html#badges">My badges</a></li><li><a href="../workshops.html" aria-current="page">Workshops</a></li><li><a href="../prompt-builder.html">Build your own tool</a></li></ul>
+  </div>
+</header>
+<main id="main">
+
+<section class="hero small">
+  <div class="container">
+    <div class="crumbs"><a href="../workshops.html">Workshops</a></div>
+    <h1>Create a lesson plan and supporting materials</h1>
+    <p class="lead">Use Gemini Canvas to build a lesson that gets students checking claims, weighing up sources and spotting bias.</p>
+  </div>
+</section>
+<div class="container c-green">
+  <div class="tabs-bar">
+    <div class="tablist" role="tablist" aria-label="Workshop sections">
+      <button class="tab" role="tab" id="tab-follow" aria-controls="panel-follow" data-hash="follow" aria-selected="true">Follow along</button>
+      <button class="tab" role="tab" id="tab-badge" aria-controls="panel-badge" data-hash="badge" aria-selected="false" tabindex="-1">Badge to claim</button>
+      <button class="tab" role="tab" id="tab-explore" aria-controls="panel-explore" data-hash="explore" aria-selected="false" tabindex="-1">Keep exploring</button>
+    </div>
+  </div>
+
+  <section class="tabpanel" role="tabpanel" id="panel-follow" aria-labelledby="tab-follow" tabindex="0">
+    <div class="intro-card"><p>You&#x27;ll plan a lesson where students check claims for themselves, then build the source pack and a simple interactive claim checker to go with it.</p><p>Pick a topic in your subject where students meet claims that need checking: a statistic, a historical account, a health claim or an advert.</p></div>
+    
+      <article class="activity">
+        <div class="activity-head"><div class="activity-num">1</div><div><h3>Plan the lesson</h3><div class="time">About 8 minutes</div></div></div>
+        <p>Ask Gemini for a lesson plan built around checking claims.</p>
+        <div class="prompt">
+          <div class="prompt-label"><span>Prompt</span><button class="copy-btn" data-copy="p1">Copy</button></div>
+          <p class="prompt-text" id="p1">Plan a <span class="blank">[LENGTH, e.g. 50-minute]</span> lesson for <span class="blank">[YEAR GROUP]</span> <span class="blank">[SUBJECT]</span> on <span class="blank">[TOPIC]</span>. The objective is for students to check whether a claim is reliable by looking at who made it, what evidence supports it and what might be left out. Include a starter, a main activity using a pack of sources, and an exit task. Show timings for each part.</p>
+        </div>
+      </article>
+      <article class="activity">
+        <div class="activity-head"><div class="activity-num">2</div><div><h3>Make a source pack</h3><div class="time">About 8 minutes</div></div></div>
+        <p>Create sources with different levels of reliability for students to compare.</p>
+        <div class="prompt">
+          <div class="prompt-label"><span>Prompt</span><button class="copy-btn" data-copy="p2">Copy</button></div>
+          <p class="prompt-text" id="p2">Create five short fictional sources about <span class="blank">[CLAIM]</span> for students to compare. Make them vary in reliability: one from an expert, one with a clear bias, one with out-of-date information, one that uses a misleading statistic, and one that is reliable but incomplete. Label each source clearly as fictional. Add a teacher answer key explaining the strengths and weaknesses of each.</p>
+        </div><div class="tip"><span aria-hidden="true">&#9733;</span><span>Always label made-up sources as fictional, so students never mistake them for real ones.</span></div>
+      </article>
+      <article class="activity">
+        <div class="activity-head"><div class="activity-num">3</div><div><h3>Build a claim checker in Canvas</h3><div class="time">About 10 minutes</div></div></div>
+        <p>Turn the source pack into an interactive activity.</p>
+        <div class="prompt">
+          <div class="prompt-label"><span>Prompt</span><button class="copy-btn" data-copy="p3">Copy</button></div>
+          <p class="prompt-text" id="p3">Build an interactive tool called &quot;Claim Checker&quot; using the five sources above. Students read each source, then rate it from 1 to 5 for reliability and choose reasons from a list: who wrote it, evidence, date, bias, missing information. After rating all five, show how their ratings compare with the answer key and explain any big differences. Keep the layout clean, with large buttons that work on Chromebooks.</p>
+        </div>
+      </article>
+      <article class="activity">
+        <div class="activity-head"><div class="activity-num">4</div><div><h3>Write an exit ticket</h3><div class="time">About 4 minutes</div></div></div>
+        <p>Finish with a quick check of what students can now do on their own.</p>
+        <div class="prompt">
+          <div class="prompt-label"><span>Prompt</span><button class="copy-btn" data-copy="p4">Copy</button></div>
+          <p class="prompt-text" id="p4">Write a three-question exit ticket for this lesson. Give students a new short claim they haven&#x27;t seen, and ask them to judge how reliable it is and explain why using what they learned today.</p>
+        </div>
+      </article>
+    <div class="callout c-green">
+      <div><h2>Finished the activities?</h2><p>Head to the badge tab, take the short quiz and claim your badge.</p></div>
+      <a class="btn btn-light" href="#badge" data-open-tab="badge">Claim your badge</a>
+    </div>
+  </section>
+
+  <section class="tabpanel" role="tabpanel" id="panel-badge" aria-labelledby="tab-badge" tabindex="0" hidden>
+    <div class="card" style="margin-bottom:20px">
+      <div class="badge-hero">
+        <div class="badge-emblem lg c-green" data-badge-id="ges8" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 5a2 2 0 012-2h5a2 2 0 012 2v16a2 2 0 00-2-2H3z"/><path d="M21 5a2 2 0 00-2-2h-5a2 2 0 00-2 2v16a2 2 0 012-2h7z"/></svg><span class="claimed-tick">&#10003;</span></div>
+        <div class="info">
+          <span class="pill">Pedagogical badge</span>
+          <h2>Create a lesson plan and supporting materials</h2>
+          <p style="color:var(--text-2);margin:0 0 18px">Earn this Google badge by completing the session and passing its short quiz. It shows you can use Gemini Canvas to build a lesson that gets students checking claims, weighing up sources and spotting bias.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="https://goo.gle/ges8" target="_blank" rel="noopener">Go to the badge</a>
+            <label class="claim-toggle"><input type="checkbox" data-claim="ges8"> I've claimed this badge</label>
+          </div>
+        </div>
+      </div>
+      <dl class="facts">
+        <div class="fact"><dt>Badge type</dt><dd>Pedagogical</dd></div>
+        <div class="fact"><dt>Who it's for</dt><dd>Designed with Years 7 to 9 in mind (US grades 6 to 8)</dd></div>
+        <div class="fact"><dt>Badge link</dt><dd><a href="https://goo.gle/ges8" target="_blank" rel="noopener">goo.gle/ges8</a></dd></div>
+      </dl>
+    </div>
+    <div class="card">
+      <h3 style="margin-bottom:18px">How to claim it</h3>
+      <ol class="claim-steps">
+        <li><strong>Finish the activities</strong>The quiz checks the ideas from the session, so do the follow-along tasks first.</li>
+        <li><strong>Open the badge page</strong>Use the Go to the badge button. It opens Google's page for this session, where you can also revisit the content later.</li>
+        <li><strong>Take the short quiz</strong>It only takes a few minutes. You can try again if you don't pass first time.</li>
+        <li><strong>Claim and share</strong>Download your badge and add it to your LinkedIn profile or email signature.</li>
+        <li><strong>Tick it off here</strong>Tick the box above to add it to your collection on the <a href="../index.html#badges">My badges</a> page.</li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="tabpanel" role="tabpanel" id="panel-explore" aria-labelledby="tab-explore" tabindex="0" hidden>
+    <div class="link-group">
+      <h3>Useful links for this workshop</h3>
+      <ul class="link-list">
+        <li><a class="link-item" href="https://goo.gle/ges5" target="_blank" rel="noopener"><span class="ico">&rarr;</span><span><strong>Evaluate resources and claims (goo.gle/ges5)</strong><span>A related badge on judging sources and claims.</span></span></a></li>
+        <li><a class="link-item" href="https://goo.gle/ges61" target="_blank" rel="noopener"><span class="ico">&rarr;</span><span><strong>Empowering Digital Citizens with Be Internet Awesome (goo.gle/ges61)</strong><span>Online safety and digital citizenship with Gemini.</span></span></a></li>
+        <li><a class="link-item" href="https://goo.gle/ges60" target="_blank" rel="noopener"><span class="ico">&rarr;</span><span><strong>Create classroom-ready instructional materials (goo.gle/ges60)</strong><span>Take your lesson materials further.</span></span></a></li>
+        <li><a class="link-item" href="../prompt-builder.html"><span class="ico">&rarr;</span><span><strong>Prompt Builder</strong><span>Build another interactive activity for the lesson.</span></span></a></li>
+      </ul>
+      <h3>More from the series</h3>
+      <ul class="link-list">
+        <li><a class="link-item" href="https://edu.google.com/intl/ALL_uk/learning-center/google-ai-educator-series/" target="_blank" rel="noopener"><span class="ico">G</span><span><strong>Google AI Educator Series</strong><span>Google's home for the series, with every session and badge.</span></span></a></li>
+        <li><a class="link-item" href="https://services.google.com/fh/files/misc/google_ai_educator_series_ges_content_library.pdf" target="_blank" rel="noopener"><span class="ico">G</span><span><strong>Full content library (PDF)</strong><span>Every session in the series with its short link.</span></span></a></li>
+        <li><a class="link-item" href="https://services.google.com/fh/files/misc/google_ai_educator_series_k12_facilitator_guide.pdf" target="_blank" rel="noopener"><span class="ico">G</span><span><strong>Facilitator guide (PDF)</strong><span>Run a session like this one with colleagues in your own school.</span></span></a></li>
+      </ul>
+      <h3>Next workshops to try</h3>
+      <ul class="link-list">
+        <li><a class="link-item c-red" href="problem-solving.html"><span class="ico">&rarr;</span><span><strong>Design problem solving scenarios that encourage critical thinking</strong><span>Use Gemini Canvas to build layered scenarios with messy data and competing interests, where there&#x27;s no quick answer to look up.</span></span></a></li>
+        <li><a class="link-item c-yellow" href="assessments.html"><span class="ico">&rarr;</span><span><strong>Design assessments that capture student thinking</strong><span>Rework a task you already set so it rewards each student&#x27;s own process, which makes it hard for AI to do the work.</span></span></a></li>
+      </ul>
+    </div>
+  </section>
+</div>
+
+</main>
+<footer>
+  <div class="container">
+    <span>&copy; 2026 Happy2Host Education. Delivered as part of the Google AI Educator Series.</span>
+    <span><a href="mailto:hello@happy2host.education">hello@happy2host.education</a></span>
+  </div>
+</footer>
+<script src="../js/main.js"></script>
+</body>
+</html>

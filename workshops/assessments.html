@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Design assessments that capture student thinking | Google AI Educator Series</title>
+<meta name="description" content="Rework a task you already set so it rewards each student&#x27;s own process, which makes it hard for AI to do the work.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="nav">
+  <div class="container nav-inner">
+    <a class="brand" href="../index.html"><span class="brand-dots" aria-hidden="true"><span></span><span></span><span></span><span></span></span>AI Educator Series</a>
+    <button class="nav-toggle" aria-expanded="false" aria-controls="nav-links">Menu</button>
+    <ul class="nav-links" id="nav-links"><li><a href="../index.html">Home</a></li><li><a href="../index.html#badges">My badges</a></li><li><a href="../workshops.html" aria-current="page">Workshops</a></li><li><a href="../prompt-builder.html">Build your own tool</a></li></ul>
+  </div>
+</header>
+<main id="main">
+
+<section class="hero small">
+  <div class="container">
+    <div class="crumbs"><a href="../workshops.html">Workshops</a></div>
+    <h1>Design assessments that capture student thinking</h1>
+    <p class="lead">Rework a task you already set so it rewards each student&#x27;s own process, which makes it hard for AI to do the work.</p>
+  </div>
+</section>
+<div class="container c-yellow">
+  <div class="tabs-bar">
+    <div class="tablist" role="tablist" aria-label="Workshop sections">
+      <button class="tab" role="tab" id="tab-follow" aria-controls="panel-follow" data-hash="follow" aria-selected="true">Follow along</button>
+      <button class="tab" role="tab" id="tab-badge" aria-controls="panel-badge" data-hash="badge" aria-selected="false" tabindex="-1">Badge to claim</button>
+      <button class="tab" role="tab" id="tab-explore" aria-controls="panel-explore" data-hash="explore" aria-selected="false" tabindex="-1">Keep exploring</button>
+    </div>
+  </div>
+
+  <section class="tabpanel" role="tabpanel" id="panel-follow" aria-labelledby="tab-follow" tabindex="0">
+    <div class="intro-card"><p>Trying to catch AI use rarely works. This session takes the other route: design the task so the thinking students show along the way is what earns the marks.</p><p>Bring a real assignment you already set. A homework task, a piece of coursework or an end-of-unit question all work well. You&#x27;ll also see how Gemini Notebook can turn your own notes into revision material.</p></div>
+    
+      <article class="activity">
+        <div class="activity-head"><div class="activity-num">1</div><div><h3>Stress-test your task</h3><div class="time">About 6 minutes</div></div></div>
+        <p>Paste in your assignment and ask Gemini how easily it could be done for a student.</p>
+        <div class="prompt">
+          <div class="prompt-label"><span>Prompt</span><button class="copy-btn" data-copy="p1">Copy</button></div>
+          <p class="prompt-text" id="p1">Here is an assignment I set for <span class="blank">[YEAR GROUP]</span> <span class="blank">[SUBJECT]</span>:
+
+<span class="blank">[PASTE YOUR TASK]</span>
+
+How easily could a student complete this using AI without doing the thinking themselves? Point out which parts are most at risk and which parts already need the student&#x27;s own input.</p>
+        </div>
+      </article>
+      <article class="activity">
+        <div class="activity-head"><div class="activity-num">2</div><div><h3>Redesign around the process</h3><div class="time">About 10 minutes</div></div></div>
+        <p>Ask Gemini to rebuild the task so students show their thinking at each stage.</p>
+        <div class="prompt">
+          <div class="prompt-label"><span>Prompt</span><button class="copy-btn" data-copy="p2">Copy</button></div>
+          <p class="prompt-text" id="p2">Redesign this assignment so the marks reward each student&#x27;s own process. Add checkpoints where students record their decisions, a short reflection on what they changed and why, and one part that links to <span class="blank">[SOMETHING PERSONAL OR LOCAL, e.g. their own data, a class trip, a conversation at home]</span>. Keep the same learning objective: <span class="blank">[OBJECTIVE]</span>.</p>
+        </div>
+      </article>
+      <article class="activity">
+        <div class="activity-head"><div class="activity-num">3</div><div><h3>Make thinking visible</h3><div class="time">About 6 minutes</div></div></div>
+        <p>Create a simple thinking log that students fill in as they work. It gives you evidence of learning that a finished product alone can't.</p>
+        <div class="prompt">
+          <div class="prompt-label"><span>Prompt</span><button class="copy-btn" data-copy="p3">Copy</button></div>
+          <p class="prompt-text" id="p3">Create a one-page thinking log for <span class="blank">[YEAR GROUP]</span> students working on <span class="blank">[TASK]</span>. Include prompts for what they tried first, where they got stuck, what they changed, and how confident they feel, using a 1 to 5 scale. Keep it short enough to fill in during a lesson.</p>
+        </div>
+      </article>
+      <article class="activity">
+        <div class="activity-head"><div class="activity-num">4</div><div><h3>Try Gemini Notebook for revision</h3><div class="time">About 8 minutes</div></div></div>
+        <ol><li>Open <a href="https://notebooklm.google.com" target="_blank" rel="noopener">Gemini Notebook</a> and create a new notebook.</li><li>Add a source: your own notes, a scheme of work or a set of slides.</li><li>Ask it to produce revision material that only uses what you uploaded.</li></ol>
+        <div class="prompt">
+          <div class="prompt-label"><span>Prompt</span><button class="copy-btn" data-copy="p4">Copy</button></div>
+          <p class="prompt-text" id="p4">Using only these sources, create a revision guide for <span class="blank">[TOPIC]</span> with key terms, a short summary of each idea, and ten quiz questions with answers. Show which source each answer comes from.</p>
+        </div><div class="tip"><span aria-hidden="true">&#9733;</span><span>Because the notebook only works from the sources you add, students can check every answer against material you gave them.</span></div>
+      </article>
+    <div class="callout c-yellow">
+      <div><h2>Finished the activities?</h2><p>Head to the badge tab, take the short quiz and claim your badge.</p></div>
+      <a class="btn btn-light" href="#badge" data-open-tab="badge">Claim your badge</a>
+    </div>
+  </section>
+
+  <section class="tabpanel" role="tabpanel" id="panel-badge" aria-labelledby="tab-badge" tabindex="0" hidden>
+    <div class="card" style="margin-bottom:20px">
+      <div class="badge-hero">
+        <div class="badge-emblem lg c-yellow" data-badge-id="ges9" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M9 3h6v3H9z"/><path d="M9 13l2 2 4-4"/></svg><span class="claimed-tick">&#10003;</span></div>
+        <div class="info">
+          <span class="pill">Pedagogical badge</span>
+          <h2>Design assessments that capture student thinking</h2>
+          <p style="color:var(--text-2);margin:0 0 18px">Earn this Google badge by completing the session and passing its short quiz. It shows you can rework a task you already set so it rewards each student&#x27;s own process, which makes it hard for AI to do the work.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="https://goo.gle/ges9" target="_blank" rel="noopener">Go to the badge</a>
+            <label class="claim-toggle"><input type="checkbox" data-claim="ges9"> I've claimed this badge</label>
+          </div>
+        </div>
+      </div>
+      <dl class="facts">
+        <div class="fact"><dt>Badge type</dt><dd>Pedagogical</dd></div>
+        <div class="fact"><dt>Who it's for</dt><dd>Designed with Years 7 to 9 in mind (US grades 6 to 8)</dd></div>
+        <div class="fact"><dt>Badge link</dt><dd><a href="https://goo.gle/ges9" target="_blank" rel="noopener">goo.gle/ges9</a></dd></div>
+      </dl>
+    </div>
+    <div class="card">
+      <h3 style="margin-bottom:18px">How to claim it</h3>
+      <ol class="claim-steps">
+        <li><strong>Finish the activities</strong>The quiz checks the ideas from the session, so do the follow-along tasks first.</li>
+        <li><strong>Open the badge page</strong>Use the Go to the badge button. It opens Google's page for this session, where you can also revisit the content later.</li>
+        <li><strong>Take the short quiz</strong>It only takes a few minutes. You can try again if you don't pass first time.</li>
+        <li><strong>Claim and share</strong>Download your badge and add it to your LinkedIn profile or email signature.</li>
+        <li><strong>Tick it off here</strong>Tick the box above to add it to your collection on the <a href="../index.html#badges">My badges</a> page.</li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="tabpanel" role="tabpanel" id="panel-explore" aria-labelledby="tab-explore" tabindex="0" hidden>
+    <div class="link-group">
+      <h3>Useful links for this workshop</h3>
+      <ul class="link-list">
+        <li><a class="link-item" href="https://goo.gle/ges19" target="_blank" rel="noopener"><span class="ico">&rarr;</span><span><strong>Create process-based assessments (goo.gle/ges19)</strong><span>The higher education version of this idea, useful for sixth form.</span></span></a></li>
+        <li><a class="link-item" href="https://goo.gle/ges20" target="_blank" rel="noopener"><span class="ico">&rarr;</span><span><strong>Create rubrics for assessments (goo.gle/ges20)</strong><span>Build clear marking criteria with Gemini.</span></span></a></li>
+        <li><a class="link-item" href="https://goo.gle/ges117" target="_blank" rel="noopener"><span class="ico">&rarr;</span><span><strong>Build interactive assessment tools, Advanced (goo.gle/ges117)</strong><span>Turn your assessment into an interactive tool with Canvas.</span></span></a></li>
+        <li><a class="link-item" href="https://notebooklm.google.com" target="_blank" rel="noopener"><span class="ico">&rarr;</span><span><strong>Gemini Notebook</strong><span>Work with Gemini on your own sources.</span></span></a></li>
+      </ul>
+      <h3>More from the series</h3>
+      <ul class="link-list">
+        <li><a class="link-item" href="https://edu.google.com/intl/ALL_uk/learning-center/google-ai-educator-series/" target="_blank" rel="noopener"><span class="ico">G</span><span><strong>Google AI Educator Series</strong><span>Google's home for the series, with every session and badge.</span></span></a></li>
+        <li><a class="link-item" href="https://services.google.com/fh/files/misc/google_ai_educator_series_ges_content_library.pdf" target="_blank" rel="noopener"><span class="ico">G</span><span><strong>Full content library (PDF)</strong><span>Every session in the series with its short link.</span></span></a></li>
+        <li><a class="link-item" href="https://services.google.com/fh/files/misc/google_ai_educator_series_k12_facilitator_guide.pdf" target="_blank" rel="noopener"><span class="ico">G</span><span><strong>Facilitator guide (PDF)</strong><span>Run a session like this one with colleagues in your own school.</span></span></a></li>
+      </ul>
+      <h3>Next workshops to try</h3>
+      <ul class="link-list">
+        <li><a class="link-item c-green" href="vibe-coding.html"><span class="ico">&rarr;</span><span><strong>Introduction to Vibe Coding with Gemini</strong><span>Describe a tool in plain English and Gemini Canvas builds it. No coding knowledge needed.</span></span></a></li>
+        <li><a class="link-item c-red" href="problem-solving.html"><span class="ico">&rarr;</span><span><strong>Design problem solving scenarios that encourage critical thinking</strong><span>Use Gemini Canvas to build layered scenarios with messy data and competing interests, where there&#x27;s no quick answer to look up.</span></span></a></li>
+      </ul>
+    </div>
+  </section>
+</div>
+
+</main>
+<footer>
+  <div class="container">
+    <span>&copy; 2026 Happy2Host Education. Delivered as part of the Google AI Educator Series.</span>
+    <span><a href="mailto:hello@happy2host.education">hello@happy2host.education</a></span>
+  </div>
+</footer>
+<script src="../js/main.js"></script>
+</body>
+</html>

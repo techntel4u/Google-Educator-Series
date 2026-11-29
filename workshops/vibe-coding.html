@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Introduction to Vibe Coding with Gemini | Google AI Educator Series</title>
+<meta name="description" content="Describe a tool in plain English and Gemini Canvas builds it. No coding knowledge needed.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="nav">
+  <div class="container nav-inner">
+    <a class="brand" href="../index.html"><span class="brand-dots" aria-hidden="true"><span></span><span></span><span></span><span></span></span>AI Educator Series</a>
+    <button class="nav-toggle" aria-expanded="false" aria-controls="nav-links">Menu</button>
+    <ul class="nav-links" id="nav-links"><li><a href="../index.html">Home</a></li><li><a href="../index.html#badges">My badges</a></li><li><a href="../workshops.html" aria-current="page">Workshops</a></li><li><a href="../prompt-builder.html">Build your own tool</a></li></ul>
+  </div>
+</header>
+<main id="main">
+
+<section class="hero small">
+  <div class="container">
+    <div class="crumbs"><a href="../workshops.html">Workshops</a></div>
+    <h1>Introduction to Vibe Coding with Gemini</h1>
+    <p class="lead">Describe a tool in plain English and Gemini Canvas builds it. No coding knowledge needed.</p>
+  </div>
+</section>
+<div class="container c-green">
+  <div class="tabs-bar">
+    <div class="tablist" role="tablist" aria-label="Workshop sections">
+      <button class="tab" role="tab" id="tab-follow" aria-controls="panel-follow" data-hash="follow" aria-selected="true">Follow along</button>
+      <button class="tab" role="tab" id="tab-badge" aria-controls="panel-badge" data-hash="badge" aria-selected="false" tabindex="-1">Badge to claim</button>
+      <button class="tab" role="tab" id="tab-explore" aria-controls="panel-explore" data-hash="explore" aria-selected="false" tabindex="-1">Keep exploring</button>
+    </div>
+  </div>
+
+  <section class="tabpanel" role="tabpanel" id="panel-follow" aria-labelledby="tab-follow" tabindex="0">
+    <div class="intro-card"><p>Vibe coding means describing the tool you want, what it should do and how it should look, and letting Gemini Canvas write the code. You&#x27;ll leave with something you built yourself, such as an interactive chart, a practice simulator or a name picker.</p><p>The Prompt Builder on this site does most of the hard thinking for you. Keep it open in another tab.</p></div>
+    
+      <article class="activity">
+        <div class="activity-head"><div class="activity-num">1</div><div><h3>Open Canvas</h3><div class="time">About 2 minutes</div></div></div>
+        <ol><li>Go to <a href="https://gemini.google.com" target="_blank" rel="noopener">gemini.google.com</a> and start a new chat.</li><li>Choose <strong>Canvas</strong> from the tools menu under the chat box.</li><li>Anything you ask for now opens in a Canvas window beside the chat, with a preview of the working tool.</li></ol>
+      </article>
+      <article class="activity">
+        <div class="activity-head"><div class="activity-num">2</div><div><h3>Warm up with a quick build</h3><div class="time">About 5 minutes</div></div></div>
+        <p>Start with something small so you can see how Canvas works. Paste this in, then press the preview button when it finishes.</p>
+        <div class="prompt">
+          <div class="prompt-label"><span>Prompt</span><button class="copy-btn" data-copy="p1">Copy</button></div>
+          <p class="prompt-text" id="p1">Build a random name picker for my classroom. I can paste in a list of student names, press a big Spin button, and one name is picked with a short animation. Picked names are greyed out so nobody is chosen twice until I press Reset. Make the text large enough to read from the back of the room.</p>
+        </div>
+      </article>
+      <article class="activity">
+        <div class="activity-head"><div class="activity-num">3</div><div><h3>Build your own tool</h3><div class="time">About 15 minutes</div></div></div>
+        <p>Now make something for your own subject. Use the <a href="../prompt-builder.html">Prompt Builder</a> to fill in the blanks, copy the finished prompt and paste it into Canvas. If you would rather write it yourself, here is the framework.</p>
+        <div class="prompt">
+          <div class="prompt-label"><span>Prompt</span><button class="copy-btn" data-copy="p2">Copy</button></div>
+          <p class="prompt-text" id="p2">Build an interactive <span class="blank">[TOOL TYPE]</span> called &quot;<span class="blank">[TOOL NAME]</span>&quot; for <span class="blank">[YEAR GROUP]</span> <span class="blank">[SUBJECT]</span> students learning about <span class="blank">[TOPIC]</span>. The key idea I want students to understand is <span class="blank">[KEY IDEA]</span>, and a common mistake they make is <span class="blank">[MISCONCEPTION]</span>. Students should be able to <span class="blank">[WHAT THEY DO]</span> using <span class="blank">[CONTROLS]</span>. As they do this, show <span class="blank">[WHAT THEY SEE]</span>. When students <span class="blank">[ACTION]</span>, give feedback that <span class="blank">[FEEDBACK STYLE]</span>. Finish with <span class="blank">[LEARNING CHECK]</span>. Write all text so a <span class="blank">[AGE]</span>-year-old could follow it, using UK spelling. Keep the layout clean and simple, with large buttons that work on <span class="blank">[DEVICE]</span>.</p>
+        </div>
+      </article>
+      <article class="activity">
+        <div class="activity-head"><div class="activity-num">4</div><div><h3>Test it and talk back</h3><div class="time">About 8 minutes</div></div></div>
+        <p>Use your tool the way a student would. Then ask for one change at a time and test again.</p>
+        <div class="prompt">
+          <div class="prompt-label"><span>Prompt 1</span><button class="copy-btn" data-copy="p3">Copy</button></div>
+          <p class="prompt-text" id="p3">Make all the text and buttons bigger so it&#x27;s readable on the classroom display.</p>
+        </div>
+        <div class="prompt">
+          <div class="prompt-label"><span>Prompt 2</span><button class="copy-btn" data-copy="p4">Copy</button></div>
+          <p class="prompt-text" id="p4">The <span class="blank">[SLIDER OR BUTTON]</span> doesn&#x27;t update the <span class="blank">[DIAGRAM OR CHART]</span>. Fix it so it changes straight away.</p>
+        </div>
+        <div class="prompt">
+          <div class="prompt-label"><span>Prompt 3</span><button class="copy-btn" data-copy="p5">Copy</button></div>
+          <p class="prompt-text" id="p5">Add a reset button that puts everything back to the start.</p>
+        </div>
+        <div class="prompt">
+          <div class="prompt-label"><span>Prompt 4</span><button class="copy-btn" data-copy="p6">Copy</button></div>
+          <p class="prompt-text" id="p6">Check it works on a phone held upright and on a tablet, and fix anything that overlaps.</p>
+        </div><div class="tip"><span aria-hidden="true">&#9733;</span><span>If a change breaks something, ask Gemini to undo the last change rather than starting again.</span></div>
+      </article>
+      <article class="activity">
+        <div class="activity-head"><div class="activity-num">5</div><div><h3>Share it with students</h3><div class="time">About 3 minutes</div></div></div>
+        <ol><li>Press <strong>Share</strong> at the top of the Canvas window and create a public link.</li><li>Post the link in Google Classroom as material or as part of an assignment.</li><li>Open the link on another device first to check it works for students.</li></ol>
+      </article>
+    <div class="callout c-green">
+      <div><h2>Finished the activities?</h2><p>Head to the badge tab, take the short quiz and claim your badge.</p></div>
+      <a class="btn btn-light" href="#badge" data-open-tab="badge">Claim your badge</a>
+    </div>
+  </section>
+
+  <section class="tabpanel" role="tabpanel" id="panel-badge" aria-labelledby="tab-badge" tabindex="0" hidden>
+    <div class="card" style="margin-bottom:20px">
+      <div class="badge-hero">
+        <div class="badge-emblem lg c-green" data-badge-id="ges3" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 7l-5 5 5 5"/><path d="M16 7l5 5-5 5"/><path d="M13.5 4l-3 16"/></svg><span class="claimed-tick">&#10003;</span></div>
+        <div class="info">
+          <span class="pill">Foundational badge</span>
+          <h2>Introduction to Vibe Coding with Gemini</h2>
+          <p style="color:var(--text-2);margin:0 0 18px">Earn this Google badge by completing the session and passing its short quiz. It shows you can describe a tool in plain English and Gemini Canvas builds it. No coding knowledge needed.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="https://goo.gle/ges3" target="_blank" rel="noopener">Go to the badge</a>
+            <label class="claim-toggle"><input type="checkbox" data-claim="ges3"> I've claimed this badge</label>
+          </div>
+        </div>
+      </div>
+      <dl class="facts">
+        <div class="fact"><dt>Badge type</dt><dd>Foundational</dd></div>
+        <div class="fact"><dt>Who it's for</dt><dd>All phases</dd></div>
+        <div class="fact"><dt>Badge link</dt><dd><a href="https://goo.gle/ges3" target="_blank" rel="noopener">goo.gle/ges3</a></dd></div>
+      </dl>
+    </div>
+    <div class="card">
+      <h3 style="margin-bottom:18px">How to claim it</h3>
+      <ol class="claim-steps">
+        <li><strong>Finish the activities</strong>The quiz checks the ideas from the session, so do the follow-along tasks first.</li>
+        <li><strong>Open the badge page</strong>Use the Go to the badge button. It opens Google's page for this session, where you can also revisit the content later.</li>
+        <li><strong>Take the short quiz</strong>It only takes a few minutes. You can try again if you don't pass first time.</li>
+        <li><strong>Claim and share</strong>Download your badge and add it to your LinkedIn profile or email signature.</li>
+        <li><strong>Tick it off here</strong>Tick the box above to add it to your collection on the <a href="../index.html#badges">My badges</a> page.</li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="tabpanel" role="tabpanel" id="panel-explore" aria-labelledby="tab-explore" tabindex="0" hidden>
+    <div class="link-group">
+      <h3>Useful links for this workshop</h3>
+      <ul class="link-list">
+        <li><a class="link-item" href="../prompt-builder.html"><span class="ico">&rarr;</span><span><strong>Prompt Builder</strong><span>Fill in the blanks to write a strong Canvas prompt in a couple of minutes.</span></span></a></li>
+        <li><a class="link-item" href="https://gemini.google.com" target="_blank" rel="noopener"><span class="ico">&rarr;</span><span><strong>Gemini</strong><span>Open Gemini and choose Canvas.</span></span></a></li>
+        <li><a class="link-item" href="https://goo.gle/ges117" target="_blank" rel="noopener"><span class="ico">&rarr;</span><span><strong>Build interactive assessment tools, Advanced (goo.gle/ges117)</strong><span>The next step up once you&#x27;re comfortable with Canvas.</span></span></a></li>
+        <li><a class="link-item" href="https://support.google.com/gemini" target="_blank" rel="noopener"><span class="ico">&rarr;</span><span><strong>Gemini Help Centre</strong><span>Search for Canvas to find Google&#x27;s guide.</span></span></a></li>
+      </ul>
+      <h3>More from the series</h3>
+      <ul class="link-list">
+        <li><a class="link-item" href="https://edu.google.com/intl/ALL_uk/learning-center/google-ai-educator-series/" target="_blank" rel="noopener"><span class="ico">G</span><span><strong>Google AI Educator Series</strong><span>Google's home for the series, with every session and badge.</span></span></a></li>
+        <li><a class="link-item" href="https://services.google.com/fh/files/misc/google_ai_educator_series_ges_content_library.pdf" target="_blank" rel="noopener"><span class="ico">G</span><span><strong>Full content library (PDF)</strong><span>Every session in the series with its short link.</span></span></a></li>
+        <li><a class="link-item" href="https://services.google.com/fh/files/misc/google_ai_educator_series_k12_facilitator_guide.pdf" target="_blank" rel="noopener"><span class="ico">G</span><span><strong>Facilitator guide (PDF)</strong><span>Run a session like this one with colleagues in your own school.</span></span></a></li>
+      </ul>
+      <h3>Next workshops to try</h3>
+      <ul class="link-list">
+        <li><a class="link-item c-red" href="problem-solving.html"><span class="ico">&rarr;</span><span><strong>Design problem solving scenarios that encourage critical thinking</strong><span>Use Gemini Canvas to build layered scenarios with messy data and competing interests, where there&#x27;s no quick answer to look up.</span></span></a></li>
+        <li><a class="link-item c-yellow" href="assessments.html"><span class="ico">&rarr;</span><span><strong>Design assessments that capture student thinking</strong><span>Rework a task you already set so it rewards each student&#x27;s own process, which makes it hard for AI to do the work.</span></span></a></li>
+      </ul>
+    </div>
+  </section>
+</div>
+
+</main>
+<footer>
+  <div class="container">
+    <span>&copy; 2026 Happy2Host Education. Delivered as part of the Google AI Educator Series.</span>
+    <span><a href="mailto:hello@happy2host.education">hello@happy2host.education</a></span>
+  </div>
+</footer>
+<script src="../js/main.js"></script>
+</body>
+</html>
