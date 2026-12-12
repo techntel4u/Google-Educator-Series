@@ -116,6 +116,14 @@ WORKSHOPS = [
     "Bring a real assignment you already set. A homework task, a piece of coursework or an end-of-unit question all work well. You'll also see how Gemini Notebook can turn your own notes into revision material."
   ],
   "activities": [
+    {"title": "Start with three Gemini prompts", "time": "10 minutes",
+     "body": "<p>Open <a href=\"https://gemini.google.com\" target=\"_blank\" rel=\"noopener\">Gemini</a> and turn on Canvas before you paste a prompt, so the result opens as a document you can edit. Pick one prompt, fill in the blanks for your own subject and class, then try another if you have time.</p>",
+     "prompts": [
+       ("Process-based assessment", "Act as a Lead [Your Subject] Teacher. I want to redesign my standard assessment on [Topic] for Year [Group]. Change this into a 3-step process-based task where pupils must submit: (1) an initial outline, (2) self-editing/metacognition notes on what they changed and why, and (3) a final response."),
+       ("Custom mark scheme generator", "Act as an exam board assessor for GCSE/A-Level [Your Subject]. Create a 4-level mark scheme for an assessment evaluating [Skill/Topic]. Ensure it doesn't just mark the final answer, but explicitly evaluates [Specific Process Skill, e.g., evaluating methods, justifying choices, or troubleshooting errors]."),
+       ("Metacognitive reflection", "Act as Head of [Your Subject]. Create a 5-point pupil self-assessment checklist and a reflection prompt for Year [Group] working on [Topic]. The checklist must force pupils to explain how they improved their work based on feedback before submitting it.")
+     ],
+     "tip": "Remember to use Canvas mode. In Gemini, choose Canvas from the tools in the prompt bar before you send the prompt."},
     {"title": "Stress-test your task", "time": "6 minutes",
      "body": "<p>Paste in your assignment and ask Gemini how easily it could be done for a student.</p>",
      "prompts": ["Here is an assignment I set for [YEAR GROUP] [SUBJECT]:\n\n[PASTE YOUR TASK]\n\nHow easily could a student complete this using AI without doing the thinking themselves? Point out which parts are most at risk and which parts already need the student's own input."]},

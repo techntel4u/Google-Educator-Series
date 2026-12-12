@@ -185,9 +185,12 @@ def workshop(w):
     acts = []
     for i, a in enumerate(w["activities"], 1):
         prompts = ""
-        for ptxt in a.get("prompts", []):
+        for n, ptxt in enumerate(a.get("prompts", []), 1):
             pid += 1
-            label = "Prompt" if len(a.get("prompts", [])) == 1 else f"Prompt {a['prompts'].index(ptxt)+1}"
+            if isinstance(ptxt, tuple):
+                label, ptxt = f"Prompt {n}: {e(ptxt[0])}", ptxt[1]
+            else:
+                label = "Prompt" if len(a.get("prompts", [])) == 1 else f"Prompt {n}"
             prompts += f"""
         <div class="prompt">
           <div class="prompt-label"><span>{label}</span><button class="copy-btn" data-copy="p{pid}">Copy</button></div>
