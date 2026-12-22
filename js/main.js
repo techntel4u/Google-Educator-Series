@@ -55,6 +55,18 @@
     });
   });
 
+  // Subject picker: show only the chosen subject's example prompt.
+  // Without JavaScript every example stays visible.
+  document.querySelectorAll('[data-subject-picker]').forEach(function (picker) {
+    var select = picker.querySelector('select');
+    var panels = picker.querySelectorAll('.subject');
+    function show() {
+      panels.forEach(function (panel) { panel.hidden = panel.id !== select.value; });
+    }
+    select.addEventListener('change', show);
+    show();
+  });
+
   // Tabs (keyboard friendly, linkable with #follow, #badge, #explore)
   var tablist = document.querySelector('[role="tablist"]');
   if (tablist) {

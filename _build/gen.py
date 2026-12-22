@@ -61,6 +61,26 @@ def blanks(text):
     return re.sub(r"\[([^\]]+)\]", r'<span class="blank">[\1]</span>', t)
 
 
+def subject_examples(items):
+    options = "".join(f'<option value="subject-{n}">{e(it[0])}</option>' for n, it in enumerate(items, 1))
+    panels = "".join(f"""
+          <div class="subject s-{colour}" id="subject-{n}">
+            <div class="subject-head"><span class="subject-tag">{e(subject)}</span><strong>{e(tool)}</strong></div>
+            <p>{e(summary)}</p>
+            <div class="prompt">
+              <div class="prompt-label"><span>Prompt</span><button class="copy-btn" data-copy="s{n}" aria-label="Copy the {e(subject)} prompt">Copy</button></div>
+              <p class="prompt-text" id="s{n}">{re.sub(r"[{]([^}]+)[}]", r'<span class="blank">\1</span>', e(text))}</p>
+            </div>
+          </div>""" for n, (subject, colour, tool, summary, text) in enumerate(items, 1))
+    return f"""
+        <div class="subject-picker" data-subject-picker>
+          <div class="field"><label for="subject-select">Your subject</label>
+          <select id="subject-select" autocomplete="off"><option value="">Choose your subject</option>{options}</select></div>
+          <div class="subject-panels" aria-live="polite">{panels}
+          </div>
+        </div>"""
+
+
 # ---------- Home ----------
 def home():
     wall = "".join(f"""
@@ -200,7 +220,7 @@ def workshop(w):
         acts.append(f"""
       <article class="activity">
         <div class="activity-head"><div class="activity-num">{i}</div><div><h3>{e(a['title'])}</h3><div class="time">About {a['time']}</div></div></div>
-        {a['body']}{prompts}{tip}
+        {a['body']}{subject_examples(a['subjects']) if a.get('subjects') else ''}{a.get('after', '')}{prompts}{tip}
       </article>""")
     intro = "".join(f"<p>{e(p)}</p>" for p in w["intro"])
     explore = "".join(f"""

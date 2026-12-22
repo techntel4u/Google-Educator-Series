@@ -62,7 +62,93 @@
       </article>
       <article class="activity">
         <div class="activity-head"><div class="activity-num">3</div><div><h3>Build your own tool</h3><div class="time">About 15 minutes</div></div></div>
-        <p>Now make something for your own subject. Use the <a href="../prompt-builder.html">Prompt Builder</a> to fill in the blanks, copy the finished prompt and paste it into Canvas. If you would rather write it yourself, here is the framework.</p>
+        <p>Now make something for your own subject. Choose your subject to see an example, copy the prompt and paste it into Canvas. The highlighted parts are the bits to change for your class.</p>
+        <div class="subject-picker" data-subject-picker>
+          <div class="field"><label for="subject-select">Your subject</label>
+          <select id="subject-select" autocomplete="off"><option value="">Choose your subject</option><option value="subject-1">Maths</option><option value="subject-2">Science</option><option value="subject-3">History</option><option value="subject-4">Geography</option><option value="subject-5">RE</option><option value="subject-6">MFL</option><option value="subject-7">English</option><option value="subject-8">Drama</option><option value="subject-9">TAs and SEN support</option><option value="subject-10">Any subject</option></select></div>
+          <div class="subject-panels" aria-live="polite">
+          <div class="subject s-green" id="subject-1">
+            <div class="subject-head"><span class="subject-tag">Maths</span><strong>Balance the Equation</strong></div>
+            <p>Learners solve equations by doing the same thing to both sides.</p>
+            <div class="prompt">
+              <div class="prompt-label"><span>Prompt</span><button class="copy-btn" data-copy="s1" aria-label="Copy the Maths prompt">Copy</button></div>
+              <p class="prompt-text" id="s1">Build an interactive tool called &quot;Balance the Equation&quot; for <span class="blank">Year 8</span> maths students learning to <span class="blank">solve linear equations such as 3x + 5 = 20</span>. Show the equation on a set of balance scales. Students choose an operation (add, subtract, multiply or divide), type a number, and it is applied to both sides. Write out each line of working as they go. A common mistake is changing only one side, so make it clear that both sides change together. If a step is correct but doesn&#x27;t help, let them carry on and offer a hint button. Include 10 equations that get harder, all with whole-number answers, and check each answer by substituting it back in. Use UK spelling, large text and buttons that work on a phone, tablet or laptop.</p>
+            </div>
+          </div>
+          <div class="subject s-blue" id="subject-2">
+            <div class="subject-head"><span class="subject-tag">Science</span><strong>Particle Explorer</strong></div>
+            <p>A temperature slider melts, boils and cools a box of particles.</p>
+            <div class="prompt">
+              <div class="prompt-label"><span>Prompt</span><button class="copy-btn" data-copy="s2" aria-label="Copy the Science prompt">Copy</button></div>
+              <p class="prompt-text" id="s2">Build an interactive simulation called &quot;Particle Explorer&quot; for <span class="blank">Year 7</span> science students learning about <span class="blank">solids, liquids and gases</span>. Show a box of water particles and a temperature slider from -50°C to 150°C. Below 0°C the particles vibrate in a regular pattern, between 0°C and 100°C they touch but slide past each other, and above 100°C they spread out and move quickly. Mark the melting point and boiling point on the slider. A common mistake is thinking the particles themselves get bigger when heated, so keep every particle the same size and point this out. Add a sentence under the box that updates to explain what is happening. Finish with four quick questions with instant feedback. Use UK spelling, large text and controls that work by touch.</p>
+            </div>
+          </div>
+          <div class="subject s-red" id="subject-3">
+            <div class="subject-head"><span class="subject-tag">History</span><strong>Cause Sorter</strong></div>
+            <p>Learners sort causes, then argue which mattered most.</p>
+            <div class="prompt">
+              <div class="prompt-label"><span>Prompt</span><button class="copy-btn" data-copy="s3" aria-label="Copy the History prompt">Copy</button></div>
+              <p class="prompt-text" id="s3">Build an interactive card sort called &quot;Cause Sorter&quot; for <span class="blank">Year 7</span> history students studying <span class="blank">why William won the Battle of Hastings in 1066</span>. Show eight short cause cards that students move into three columns: Leadership, Luck and Preparation. Let them tap a card and then tap a column, as well as drag. Some cards could fit more than one column, so don&#x27;t mark choices right or wrong. Ask students to type one sentence explaining where they put each card. Then ask them to choose the most important cause and complete a paragraph using sentence starters. Add an Edit Cards button so I can check and change the wording of every card before the lesson, and a Print button for the finished work. Use UK spelling and large, clear text.</p>
+            </div>
+          </div>
+          <div class="subject s-green" id="subject-4">
+            <div class="subject-head"><span class="subject-tag">Geography</span><strong>Flood Risk Simulator</strong></div>
+            <p>Change the rain and the land, and watch the river respond.</p>
+            <div class="prompt">
+              <div class="prompt-label"><span>Prompt</span><button class="copy-btn" data-copy="s4" aria-label="Copy the Geography prompt">Copy</button></div>
+              <p class="prompt-text" id="s4">Build an interactive simulation called &quot;Flood Risk Simulator&quot; for <span class="blank">Year 9</span> geography students learning about <span class="blank">why rivers flood</span>. Show a simple river valley with four sliders: Rainfall, Steepness of the land, Trees, and Buildings and roads. As the sliders move, change the river level in the picture and draw a simple graph of river level over time. More rain, steeper land and more buildings should make the river rise faster and higher, and more trees should slow it down. Say on screen that this is a simplified model. Add three challenges, such as &quot;Keep the town dry in heavy rain without moving the houses&quot;, and ask students to explain what they changed and why. Use UK spelling, large text and sliders that work by touch.</p>
+            </div>
+          </div>
+          <div class="subject s-yellow" id="subject-5">
+            <div class="subject-head"><span class="subject-tag">RE</span><strong>Same and Different</strong></div>
+            <p>A comparing tool that uses your own wording.</p>
+            <div class="prompt">
+              <div class="prompt-label"><span>Prompt</span><button class="copy-btn" data-copy="s5" aria-label="Copy the RE prompt">Copy</button></div>
+              <p class="prompt-text" id="s5">Build an interactive comparing tool called &quot;Same and Different&quot; for <span class="blank">Year 8</span> religious education students comparing <span class="blank">places of worship in two religions</span>. Give me a teacher set-up screen where I type the two headings and up to 12 statements, and choose whether each one belongs to the first, the second or both. Do not write any statements about the religions yourself. In student view, show a large two-circle Venn diagram and let students tap a statement and then tap where it belongs. When they check their answers, show which to look at again. Finish by asking them to write one similarity and one difference in full sentences. Keep the tone respectful, use neutral colours and plain labels, and use UK spelling with large text.</p>
+            </div>
+          </div>
+          <div class="subject s-blue" id="subject-6">
+            <div class="subject-head"><span class="subject-tag">MFL</span><strong>Café Conversation</strong></div>
+            <p>Order food and drink, hear it spoken, and build a dialogue.</p>
+            <div class="prompt">
+              <div class="prompt-label"><span>Prompt</span><button class="copy-btn" data-copy="s6" aria-label="Copy the MFL prompt">Copy</button></div>
+              <p class="prompt-text" id="s6">Build an interactive speaking practice tool called &quot;Café Conversation&quot; for <span class="blank">Year 8</span> students learning <span class="blank">French</span>. The topic is <span class="blank">ordering food and drink</span>. Show a chat between a waiter and the student. The waiter says a short line, and the student chooses the best of three replies. Add a Listen button to each line that uses the browser&#x27;s built-in text-to-speech in the right language, with a slower speed option. Add a Show English button that is off to start with. If a reply doesn&#x27;t fit, explain why in simple English and let them try again. At the end, show the whole conversation so pairs can read it aloud, then hide some words so they can say it from memory. Use UK spelling for the English and large text.</p>
+            </div>
+          </div>
+          <div class="subject s-red" id="subject-7">
+            <div class="subject-head"><span class="subject-tag">English</span><strong>Sentence Stretcher</strong></div>
+            <p>Turn a plain sentence into a better one, one step at a time.</p>
+            <div class="prompt">
+              <div class="prompt-label"><span>Prompt</span><button class="copy-btn" data-copy="s7" aria-label="Copy the English prompt">Copy</button></div>
+              <p class="prompt-text" id="s7">Build an interactive writing tool called &quot;Sentence Stretcher&quot; for <span class="blank">Year 7</span> English students learning to <span class="blank">write more descriptive sentences</span>. Start with a plain sentence such as &quot;The dog ran.&quot; Give students buttons for When, Where, How, Stronger verb and Simile. Each button opens a box with a short tip where students type their own words, and the new part appears in the sentence in its own colour. Don&#x27;t write the words for them. Show the original and the new sentence one above the other. A common mistake is adding too many adjectives, so include a &quot;Read it aloud&quot; step that asks which word they could remove. Let them save five sentences and copy them all at once. Include 10 starter sentences. Use UK spelling and large text.</p>
+            </div>
+          </div>
+          <div class="subject s-yellow" id="subject-8">
+            <div class="subject-head"><span class="subject-tag">Drama</span><strong>Scene Starter</strong></div>
+            <p>Random characters, places and problems for quick improvisation.</p>
+            <div class="prompt">
+              <div class="prompt-label"><span>Prompt</span><button class="copy-btn" data-copy="s8" aria-label="Copy the Drama prompt">Copy</button></div>
+              <p class="prompt-text" id="s8">Build a tool called &quot;Scene Starter&quot; for <span class="blank">Year 9</span> drama students practising <span class="blank">improvisation in pairs</span>. A large button picks a random character for each student, a place, a problem and an emotion. Let students lock any part they like and pick the rest again. Add two timers that I can adjust: 60 seconds to plan and 2 minutes to perform, with a clear message when the time is up. After each scene, show three questions for the audience about voice, movement and staying in character. Include at least 15 choices for each part, all suitable for a school, and an Edit button so I can add my own. Use very large, high-contrast text that can be read from the back of a hall, and UK spelling.</p>
+            </div>
+          </div>
+          <div class="subject s-green" id="subject-9">
+            <div class="subject-head"><span class="subject-tag">TAs and SEN support</span><strong>Now, Next, Then</strong></div>
+            <p>A calm visual board for breaking a task into steps.</p>
+            <div class="prompt">
+              <div class="prompt-label"><span>Prompt</span><button class="copy-btn" data-copy="s9" aria-label="Copy the TAs and SEN support prompt">Copy</button></div>
+              <p class="prompt-text" id="s9">Build a simple visual board called &quot;Now, Next, Then&quot; for a teaching assistant supporting <span class="blank">one student in a mainstream lesson</span>. Show three large cards labelled Now, Next and Then. I can type a short task on each card and choose a simple picture for it from a set you draw. Add a timer to the Now card that shows time shrinking as a coloured shape, with an option to hide the numbers. A large Done button moves the cards along and shows a short, calm message. Add a &quot;I need help&quot; button and an &quot;I need a break&quot; button. Use soft colours, no flashing, no sudden sounds and very little text. Don&#x27;t ask for the student&#x27;s name or any personal details. Make it work well on a tablet and use UK spelling.</p>
+            </div>
+          </div>
+          <div class="subject s-blue" id="subject-10">
+            <div class="subject-head"><span class="subject-tag">Any subject</span><strong>Retrieval Grid</strong></div>
+            <p>Paste in your own questions for a quick starter activity.</p>
+            <div class="prompt">
+              <div class="prompt-label"><span>Prompt</span><button class="copy-btn" data-copy="s10" aria-label="Copy the Any subject prompt">Copy</button></div>
+              <p class="prompt-text" id="s10">Build a starter activity called &quot;Retrieval Grid&quot; for <span class="blank">any class</span>. Give me a set-up screen where I paste nine questions and answers, one pair per line, with the question and answer separated by a | symbol. Show the questions in a 3 by 3 grid with 1, 2 or 3 points on each row. When I tap a square, show the question in large text, then a Show Answer button. Let me give the points to Team A or Team B and keep the score at the top. Grey out squares that have been used. Add a Shuffle button and a Reset button, and include one sample set about <span class="blank">study skills</span> so I can see how it works. Use large, high-contrast text for a classroom screen and UK spelling.</p>
+            </div>
+          </div>
+          </div>
+        </div><h4>Start from your own idea</h4><p>Use the <a href="../prompt-builder.html">Prompt Builder</a> to fill in the blanks, copy the finished prompt and paste it into Canvas. If you would rather write it yourself, here is the framework.</p>
         <div class="prompt">
           <div class="prompt-label"><span>Prompt</span><button class="copy-btn" data-copy="p4">Copy</button></div>
           <p class="prompt-text" id="p4">Build an interactive <span class="blank">[TOOL TYPE]</span> called &quot;<span class="blank">[TOOL NAME]</span>&quot; for <span class="blank">[YEAR GROUP]</span> <span class="blank">[SUBJECT]</span> students learning about <span class="blank">[TOPIC]</span>. The key idea I want students to understand is <span class="blank">[KEY IDEA]</span>, and a common mistake they make is <span class="blank">[MISCONCEPTION]</span>. Students should be able to <span class="blank">[WHAT THEY DO]</span> using <span class="blank">[CONTROLS]</span>. As they do this, show <span class="blank">[WHAT THEY SEE]</span>. When students <span class="blank">[ACTION]</span>, give feedback that <span class="blank">[FEEDBACK STYLE]</span>. Finish with <span class="blank">[LEARNING CHECK]</span>. Write all text so a <span class="blank">[AGE]</span>-year-old could follow it, using UK spelling. Keep the layout clean and simple, with large buttons that work on <span class="blank">[DEVICE]</span>.</p>

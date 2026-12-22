@@ -331,3 +331,20 @@ footer a { color: var(--text-2); }
 .partner-steps .ps-num { flex: 0 0 36px; width: 36px; height: 36px; border-radius: 50%; background: #4285f4; color: #fff; display: grid; place-items: center; font-weight: 600; }
 .partner-steps strong { color: #4285f4; font-weight: 600; }
 @media (max-width: 560px) { .partner-steps li { padding: 12px 14px; font-size: 15px; gap: 12px; } .partner-steps .ps-num { flex-basis: 30px; width: 30px; height: 30px; } }
+
+/* Subject examples (vibe coding workshop) */
+.subject-picker { margin: 16px 0 26px; }
+.subject-picker .field { max-width: 380px; margin-bottom: 0; }
+.subject-picker .field label { display: block; font-weight: 600; margin-bottom: 6px; color: var(--text); }
+.subject-picker select { min-height: 48px; font-weight: 600; cursor: pointer; }
+.subject { --s: #1557b0; margin-top: 18px; }
+.subject[hidden] { display: none; }
+.subject.s-red { --s: #b3261e; }
+.subject.s-green { --s: #146c2e; }
+.subject.s-yellow { --s: #8a4b00; }
+.subject-head { display: flex; align-items: center; flex-wrap: wrap; gap: 8px 12px; }
+.subject-head strong { font-size: 19px; letter-spacing: -0.01em; color: var(--text); }
+.subject-tag { background: var(--s); color: #fff; font-weight: 700; font-size: 15px; line-height: 1.25; padding: 7px 14px; border-radius: 10px; }
+.subject > p { margin: 8px 0 0; }
+.subject .prompt { border-left-color: var(--s); }
+.activity h4 { margin: 0; font-size: 18px; letter-spacing: -0.01em; }
