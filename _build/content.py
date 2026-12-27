@@ -233,8 +233,7 @@ WORKSHOPS = [
        ("Starting text", "Water evaporates from oceans, lakes and rivers when it is heated by the Sun, turning from a liquid into water vapour. As the vapour rises, it cools and condenses into tiny droplets that form clouds. When the droplets join together and become heavy, they fall as precipitation, such as rain, sleet or snow. The water then flows over the land as surface run-off or soaks into the ground, eventually returning to the sea, where the cycle begins again."),
        ("Three reading ages", "Rewrite this KS3 science paragraph on the water cycle for three groups of Year 7 students, at reading ages 8, 11 and 14.\n\nKeep the science the same in all three.\n\nFor the reading age 8 version, use short sentences, bold the key words, and add a glossary with a simple picture idea for each word."),
        ("Make a resource", "Put the three versions into a table with a column where students answer two questions in their own words.")
-     ],
-     "tip": "Read the reading age 8 version carefully and check that none of the science has changed."},
+     ]},
     {"title": "Same question, two answers", "time": "3 minutes",
      "body": "<p>Ask this in a normal chat. Then start a new chat, turn on <strong>Guided Learning</strong> from the tools menu and ask it again. Compare the two answers.</p>",
      "prompts": ["I am 9 years old. Tell me about the Romans in Scotland"],
