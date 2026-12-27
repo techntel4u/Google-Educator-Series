@@ -66,19 +66,19 @@ WORKSHOPS = [
     "Have a topic from your next fortnight of teaching in mind before you start."
   ],
   "activities": [
-    {"title": "Open Gemini and get set up", "time": "3 minutes",
+    {"title": "Open Gemini and get set up",
      "body": "<ol><li>Go to <a href=\"https://gemini.google.com\" target=\"_blank\" rel=\"noopener\">gemini.google.com</a>.</li><li>Check you are signed in with your school Google account. Your initial or photo appears in the top right corner.</li><li>Start a new chat.</li></ol>",
      "tip": "Use your school account, not a personal one. Gemini for Education gives you extra data protection when you are signed in through school."},
-    {"title": "Find your bottleneck", "time": "5 minutes",
+    {"title": "Find your bottleneck",
      "body": "<p>Tell Gemini where your planning time goes and ask for ideas. Replace the parts in brackets.</p>",
      "prompts": ["I teach [SUBJECT] to [YEAR GROUP]. The part of planning that takes me longest is [TASK, e.g. making differentiated worksheets]. Suggest ways Gemini could take on some of that work, with an example prompt for each one."]},
-    {"title": "Build a scaffold", "time": "8 minutes",
+    {"title": "Build a scaffold",
      "body": "<p>Pick a task students often find hard to start. Ask Gemini for a scaffold you could hand out tomorrow.</p>",
      "prompts": ["Act as an experienced [SUBJECT] teacher. My [YEAR GROUP] class is working on [TASK]. Create a step-by-step scaffold that helps them get started, with sentence starters for each step and a short checklist they can tick off. Keep the language suitable for a [AGE]-year-old."]},
-    {"title": "Explain it with an analogy", "time": "5 minutes",
+    {"title": "Explain it with an analogy",
      "body": "<p>Analogies help students hold on to abstract ideas. Ask for several and pick the one that fits your class.</p>",
      "prompts": ["Give me four different analogies to explain [CONCEPT] to [YEAR GROUP] students. For each one, say where the analogy breaks down so I can point that out to the class."]},
-    {"title": "Talk back to Gemini", "time": "5 minutes",
+    {"title": "Talk back to Gemini",
      "body": "<p>The first answer is a draft. Reply in the same chat to shape it. Try one or two of these follow-ups on your scaffold.</p>",
      "prompts": ["Make it shorter and put the steps in a table.", "Rewrite this for a student with a reading age of [AGE].", "Add a challenge question for students who finish early.", "Change the examples so they link to [LOCAL CONTEXT OR STUDENT INTEREST]."],
      "tip": "A good prompt usually says who Gemini should act as, what the task is, who it's for and what format you want back."}
@@ -151,7 +151,7 @@ WORKSHOPS = [
     "Bring a real assignment you already set. A homework task, a piece of coursework or an end-of-unit question all work well. You'll also see how Gemini Notebook can turn your own notes into revision material."
   ],
   "activities": [
-    {"title": "Start with three Gemini prompts", "time": "10 minutes",
+    {"title": "Start with three Gemini prompts",
      "body": "<p>Open <a href=\"https://gemini.google.com\" target=\"_blank\" rel=\"noopener\">Gemini</a> and turn on Canvas before you paste a prompt, so the result opens as a document you can edit. Pick one prompt, fill in the blanks for your own subject and class, then try another if you have time.</p>",
      "prompts": [
        ("Process-based assessment", "Act as a Lead [Your Subject] Teacher. I want to redesign my standard assessment on [Topic] for Year [Group]. Change this into a 3-step process-based task where pupils must submit: (1) an initial outline, (2) self-editing/metacognition notes on what they changed and why, and (3) a final response."),
@@ -159,16 +159,16 @@ WORKSHOPS = [
        ("Metacognitive reflection", "Act as Head of [Your Subject]. Create a 5-point pupil self-assessment checklist and a reflection prompt for Year [Group] working on [Topic]. The checklist must force pupils to explain how they improved their work based on feedback before submitting it.")
      ],
      "tip": "Remember to use Canvas mode. In Gemini, choose Canvas from the tools in the prompt bar before you send the prompt."},
-    {"title": "Stress-test your task", "time": "6 minutes",
+    {"title": "Stress-test your task",
      "body": "<p>Paste in your assignment and ask Gemini how easily it could be done for a student.</p>",
      "prompts": ["Here is an assignment I set for [YEAR GROUP] [SUBJECT]:\n\n[PASTE YOUR TASK]\n\nHow easily could a student complete this using AI without doing the thinking themselves? Point out which parts are most at risk and which parts already need the student's own input."]},
-    {"title": "Redesign around the process", "time": "10 minutes",
+    {"title": "Redesign around the process",
      "body": "<p>Ask Gemini to rebuild the task so students show their thinking at each stage.</p>",
      "prompts": ["Redesign this assignment so the marks reward each student's own process. Add checkpoints where students record their decisions, a short reflection on what they changed and why, and one part that links to [SOMETHING PERSONAL OR LOCAL, e.g. their own data, a class trip, a conversation at home]. Keep the same learning objective: [OBJECTIVE]."]},
-    {"title": "Make thinking visible", "time": "6 minutes",
+    {"title": "Make thinking visible",
      "body": "<p>Create a simple thinking log that students fill in as they work. It gives you evidence of learning that a finished product alone can't.</p>",
      "prompts": ["Create a one-page thinking log for [YEAR GROUP] students working on [TASK]. Include prompts for what they tried first, where they got stuck, what they changed, and how confident they feel, using a 1 to 5 scale. Keep it short enough to fill in during a lesson."]},
-    {"title": "Try Gemini Notebook for revision", "time": "8 minutes",
+    {"title": "Try Gemini Notebook for revision",
      "body": "<ol><li>Open <a href=\"https://notebooklm.google.com\" target=\"_blank\" rel=\"noopener\">Gemini Notebook</a> and create a new notebook.</li><li>Add a source: your own notes, a scheme of work or a set of slides.</li><li>Ask it to produce revision material that only uses what you uploaded.</li></ol>",
      "prompts": ["Using only these sources, create a revision guide for [TOPIC] with key terms, a short summary of each idea, and ten quiz questions with answers. Show which source each answer comes from."],
      "tip": "Because the notebook only works from the sources you add, students can check every answer against material you gave them."}
@@ -195,17 +195,17 @@ WORKSHOPS = [
     "This links closely with metacognition: the last activity gives students questions about how they reached their decision."
   ],
   "activities": [
-    {"title": "Build a messy scenario", "time": "8 minutes",
+    {"title": "Build a messy scenario",
      "body": "<p>Ask Gemini for a scenario with no clean answer.</p>",
      "prompts": ["Create a realistic problem-solving scenario for [YEAR GROUP] [SUBJECT] students on [TOPIC]. Include at least three people or groups with competing interests, some information that is incomplete or contradictory, and a decision students must make and justify. There should be no single correct answer. Write it as a one-page brief."]},
-    {"title": "Add messy data", "time": "6 minutes",
+    {"title": "Add messy data",
      "body": "<p>Give students evidence to sift. Ask for a data set with the kinds of flaws real data has.</p>",
      "prompts": ["Create a small data set to go with this scenario. Include a few missing values, one outlier, and one figure from a source with a clear interest in the outcome. Add a note for me, not students, explaining each problem in the data."]},
-    {"title": "Turn it into an interactive scenario", "time": "12 minutes",
+    {"title": "Turn it into an interactive scenario",
      "body": "<p>Open Canvas and ask it to build the scenario as a tool students can work through.</p>",
      "prompts": ["Build an interactive scenario called \"[SCENARIO NAME]\" based on the brief and data above. Students read the brief, open each stakeholder's view, look at the data in a table and chart, then choose a decision. After they choose, show the likely consequences for each stakeholder and ask them to justify their choice in a text box. Keep the design clean, with large buttons that work on Chromebooks."],
      "tip": "Try the scenario yourself and make a decision you think is weak. Check the feedback still makes students think, rather than just telling them they're wrong."},
-    {"title": "Add thinking questions", "time": "5 minutes",
+    {"title": "Add thinking questions",
      "body": "<p>Finish with questions that make students reflect on how they decided.</p>",
      "prompts": ["Write five metacognition questions students answer after making their decision. They should ask what evidence students trusted most and why, what they ignored, what would change their mind, and how a stakeholder who disagrees would argue back."]}
   ],
@@ -285,17 +285,17 @@ WORKSHOPS = [
     "Pick a topic in your subject where students meet claims that need checking: a statistic, a historical account, a health claim or an advert."
   ],
   "activities": [
-    {"title": "Plan the lesson", "time": "8 minutes",
+    {"title": "Plan the lesson",
      "body": "<p>Ask Gemini for a lesson plan built around checking claims.</p>",
      "prompts": ["Plan a [LENGTH, e.g. 50-minute] lesson for [YEAR GROUP] [SUBJECT] on [TOPIC]. The objective is for students to check whether a claim is reliable by looking at who made it, what evidence supports it and what might be left out. Include a starter, a main activity using a pack of sources, and an exit task. Show timings for each part."]},
-    {"title": "Make a source pack", "time": "8 minutes",
+    {"title": "Make a source pack",
      "body": "<p>Create sources with different levels of reliability for students to compare.</p>",
      "prompts": ["Create five short fictional sources about [CLAIM] for students to compare. Make them vary in reliability: one from an expert, one with a clear bias, one with out-of-date information, one that uses a misleading statistic, and one that is reliable but incomplete. Label each source clearly as fictional. Add a teacher answer key explaining the strengths and weaknesses of each."],
      "tip": "Always label made-up sources as fictional, so students never mistake them for real ones."},
-    {"title": "Build a claim checker in Canvas", "time": "10 minutes",
+    {"title": "Build a claim checker in Canvas",
      "body": "<p>Turn the source pack into an interactive activity.</p>",
      "prompts": ["Build an interactive tool called \"Claim Checker\" using the five sources above. Students read each source, then rate it from 1 to 5 for reliability and choose reasons from a list: who wrote it, evidence, date, bias, missing information. After rating all five, show how their ratings compare with the answer key and explain any big differences. Keep the layout clean, with large buttons that work on Chromebooks."]},
-    {"title": "Write an exit ticket", "time": "4 minutes",
+    {"title": "Write an exit ticket",
      "body": "<p>Finish with a quick check of what students can now do on their own.</p>",
      "prompts": ["Write a three-question exit ticket for this lesson. Give students a new short claim they haven't seen, and ask them to judge how reliable it is and explain why using what they learned today."]}
   ],
