@@ -123,6 +123,9 @@ WORKSHOPS = [
      "body": "<p>Use your tool the way a student would. Then ask for one change at a time and test again.</p>",
      "prompts": ["Make all the text and buttons bigger so it's readable on the classroom display.", "The [SLIDER OR BUTTON] doesn't update the [DIAGRAM OR CHART]. Fix it so it changes straight away.", "Add a reset button that puts everything back to the start.", "Check it works on a phone held upright and on a tablet, and fix anything that overlaps."],
      "tip": "If a change breaks something, ask Gemini to undo the last change rather than starting again."},
+    {"title": "Create a 3D simulation prompt",
+     "body": "<p>Paste this into Gemini. Then copy the prompt it writes and paste that into Canvas to build the simulation.</p>",
+     "prompts": ["Act as an expert prompt engineer. Use the PARTS framework (Persona, Aim, Recipients, Theme, and Structure) to create an effective prompt for a teacher who wants to create a 3D simulation of a GCSE topic that you pick at random. Keep the prompt generic so it can easily be adapted. Present it as one paragraph."]},
     {"title": "Share it with students", "time": "3 minutes",
      "body": "<ol><li>Press <strong>Share</strong> at the top of the Canvas window and create a public link.</li><li>Post the link in Google Classroom as material or as part of an assignment.</li><li>Open the link on another device first to check it works for students.</li></ol>"}
   ],
