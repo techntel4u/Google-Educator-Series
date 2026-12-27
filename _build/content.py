@@ -40,6 +40,16 @@ SUBJECT_EXAMPLES = [
     ("Any subject", "blue", "Retrieval Grid", "Paste in your own questions for a quick starter activity.", "Build a starter activity called \"Retrieval Grid\" for {any class}. Give me a set-up screen where I paste nine questions and answers, one pair per line, with the question and answer separated by a | symbol. Show the questions in a 3 by 3 grid with 1, 2 or 3 points on each row. When I tap a square, show the question in large text, then a Show Answer button. Let me give the points to Team A or Team B and keep the score at the top. Grey out squares that have been used. Add a Shuffle button and a Reset button, and include one sample set about {study skills} so I can see how it works. Use large, high-contrast text for a classroom screen and UK spelling."),
 ]
 
+# (need, colour, title, summary, prompt)
+NEED_EXAMPLES = [
+  ("Reading well below age", "blue", "Year 10 History", "A source summary at a lower reading age.", "Rewrite this Year 10 History source summary at a reading age of 9. Keep every date, name and cause. Use one idea per sentence."),
+  ("Dyslexia-friendly layout", "green", "Year 8 English", "A homework sheet that is easier to follow.", "Reformat this Year 8 English homework sheet with short paragraphs, numbered instructions, one task per line, key words in bold, no italics and plenty of white space."),
+  ("Literal language", "yellow", "Year 9 practical", "Instructions with no idioms.", "Rewrite these Year 9 practical instructions with no idioms or figurative language. Number every step and say exactly what to do and when to stop."),
+  ("Attention and working memory", "red", "Year 11 Business", "A case study in short chunks.", "Break this Year 11 Business case study task into five short chunks, each with a checkbox and a time guide."),
+  ("Higher attainers", "blue", "Year 9 Geography", "An extended version with counter-arguments.", "Take this Year 9 Geography text and write an extended version with two counter-arguments and a question asking which is stronger and why."),
+  ("New to English", "green", "Year 7 vocabulary", "A key word list with translations.", "Create a key vocabulary list for this Year 7 topic with simple definitions, the Punjabi or Urdu translation, and a sentence using each word."),
+]
+
 WORKSHOPS = [
  {
   "slug": "gemini-for-education",
@@ -217,6 +227,25 @@ WORKSHOPS = [
     "Bring a text, worksheet or set of instructions you use with a mixed class."
   ],
   "activities": [
+    {"title": "Follow the live demo", "time": "8 minutes",
+     "body": "<p>Open <a href=\"https://gemini.google.com\" target=\"_blank\" rel=\"noopener\">gemini.google.com</a>, start a new chat and paste these in one at a time, in the same chat.</p>",
+     "prompts": [
+       ("Starting text", "Water evaporates from oceans, lakes and rivers when it is heated by the Sun, turning from a liquid into water vapour. As the vapour rises, it cools and condenses into tiny droplets that form clouds. When the droplets join together and become heavy, they fall as precipitation, such as rain, sleet or snow. The water then flows over the land as surface run-off or soaks into the ground, eventually returning to the sea, where the cycle begins again."),
+       ("Three reading ages", "Rewrite this KS3 science paragraph on the water cycle for three groups of Year 7 students, at reading ages 8, 11 and 14.\n\nKeep the science the same in all three.\n\nFor the reading age 8 version, use short sentences, bold the key words, and add a glossary with a simple picture idea for each word."),
+       ("Make a resource", "Put the three versions into a table with a column where students answer two questions in their own words.")
+     ],
+     "tip": "Read the reading age 8 version carefully and check that none of the science has changed."},
+    {"title": "Same question, two answers", "time": "3 minutes",
+     "body": "<p>Ask this in a normal chat. Then start a new chat, turn on <strong>Guided Learning</strong> from the tools menu and ask it again. Compare the two answers.</p>",
+     "prompts": ["I am 9 years old. Tell me about the Romans in Scotland"],
+     "tip": "Always state the learner's age when you use Guided Learning."},
+    {"title": "Visualise it", "time": "2 minutes",
+     "body": "<p>Use Gemini to help visualise something that might be too abstract for a learner.</p>",
+     "prompts": ["Help me to visualise what the centre of Ancient Rome would have looked like"]},
+    {"title": "Have a go", "time": "10 minutes",
+     "body": "<p>Choose a student need to see an example prompt, then change it to suit your own lesson. Paste your text in underneath the prompt. Never put a student's name or diagnosis in a prompt. Describe the need instead.</p>",
+     "picker": ("Student need", "Choose a student need"),
+     "subjects": NEED_EXAMPLES},
     {"title": "Level a text three ways", "time": "8 minutes",
      "body": "<p>Paste in a passage and ask for versions at different reading levels.</p>",
      "prompts": ["Rewrite the passage below in three versions for [YEAR GROUP] [SUBJECT]: one for a reading age of [LOWER AGE], one at the original level, and one with extra challenge. Keep the same key facts in every version. Under each version, add two comprehension questions that only use that version's text.\n\n[PASTE YOUR TEXT]"]},

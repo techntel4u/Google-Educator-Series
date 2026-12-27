@@ -41,37 +41,131 @@
     <div class="intro-card"><p>You&#x27;ll take one resource you already use and make versions of it for different readers, then add support for students with SEN and students learning English.</p><p>Bring a text, worksheet or set of instructions you use with a mixed class.</p></div>
     
       <article class="activity">
-        <div class="activity-head"><div class="activity-num">1</div><div><h3>Level a text three ways</h3><div class="time">About 8 minutes</div></div></div>
+        <div class="activity-head"><div class="activity-num">1</div><div><h3>Follow the live demo</h3><div class="time">About 8 minutes</div></div></div>
+        <p>Open <a href="https://gemini.google.com" target="_blank" rel="noopener">gemini.google.com</a>, start a new chat and paste these in one at a time, in the same chat.</p>
+        <div class="prompt">
+          <div class="prompt-label"><span>Prompt 1: Starting text</span><button class="copy-btn" data-copy="p1">Copy</button></div>
+          <p class="prompt-text" id="p1">Water evaporates from oceans, lakes and rivers when it is heated by the Sun, turning from a liquid into water vapour. As the vapour rises, it cools and condenses into tiny droplets that form clouds. When the droplets join together and become heavy, they fall as precipitation, such as rain, sleet or snow. The water then flows over the land as surface run-off or soaks into the ground, eventually returning to the sea, where the cycle begins again.</p>
+        </div>
+        <div class="prompt">
+          <div class="prompt-label"><span>Prompt 2: Three reading ages</span><button class="copy-btn" data-copy="p2">Copy</button></div>
+          <p class="prompt-text" id="p2">Rewrite this KS3 science paragraph on the water cycle for three groups of Year 7 students, at reading ages 8, 11 and 14.
+
+Keep the science the same in all three.
+
+For the reading age 8 version, use short sentences, bold the key words, and add a glossary with a simple picture idea for each word.</p>
+        </div>
+        <div class="prompt">
+          <div class="prompt-label"><span>Prompt 3: Make a resource</span><button class="copy-btn" data-copy="p3">Copy</button></div>
+          <p class="prompt-text" id="p3">Put the three versions into a table with a column where students answer two questions in their own words.</p>
+        </div><div class="tip"><span aria-hidden="true">&#9733;</span><span>Read the reading age 8 version carefully and check that none of the science has changed.</span></div>
+      </article>
+      <article class="activity">
+        <div class="activity-head"><div class="activity-num">2</div><div><h3>Same question, two answers</h3><div class="time">About 3 minutes</div></div></div>
+        <p>Ask this in a normal chat. Then start a new chat, turn on <strong>Guided Learning</strong> from the tools menu and ask it again. Compare the two answers.</p>
+        <div class="prompt">
+          <div class="prompt-label"><span>Prompt</span><button class="copy-btn" data-copy="p4">Copy</button></div>
+          <p class="prompt-text" id="p4">I am 9 years old. Tell me about the Romans in Scotland</p>
+        </div><div class="tip"><span aria-hidden="true">&#9733;</span><span>Always state the learner&#x27;s age when you use Guided Learning.</span></div>
+      </article>
+      <article class="activity">
+        <div class="activity-head"><div class="activity-num">3</div><div><h3>Visualise it</h3><div class="time">About 2 minutes</div></div></div>
+        <p>Use Gemini to help visualise something that might be too abstract for a learner.</p>
+        <div class="prompt">
+          <div class="prompt-label"><span>Prompt</span><button class="copy-btn" data-copy="p5">Copy</button></div>
+          <p class="prompt-text" id="p5">Help me to visualise what the centre of Ancient Rome would have looked like</p>
+        </div>
+      </article>
+      <article class="activity">
+        <div class="activity-head"><div class="activity-num">4</div><div><h3>Have a go</h3><div class="time">About 10 minutes</div></div></div>
+        <p>Choose a student need to see an example prompt, then change it to suit your own lesson. Paste your text in underneath the prompt. Never put a student's name or diagnosis in a prompt. Describe the need instead.</p>
+        <div class="subject-picker" data-subject-picker>
+          <div class="field"><label for="subject-select">Student need</label>
+          <select id="subject-select" autocomplete="off"><option value="">Choose a student need</option><option value="subject-1">Reading well below age</option><option value="subject-2">Dyslexia-friendly layout</option><option value="subject-3">Literal language</option><option value="subject-4">Attention and working memory</option><option value="subject-5">Higher attainers</option><option value="subject-6">New to English</option></select></div>
+          <div class="subject-panels" aria-live="polite">
+          <div class="subject s-blue" id="subject-1">
+            <div class="subject-head"><span class="subject-tag">Reading well below age</span><strong>Year 10 History</strong></div>
+            <p>A source summary at a lower reading age.</p>
+            <div class="prompt">
+              <div class="prompt-label"><span>Prompt</span><button class="copy-btn" data-copy="s1" aria-label="Copy the Reading well below age prompt">Copy</button></div>
+              <p class="prompt-text" id="s1">Rewrite this Year 10 History source summary at a reading age of 9. Keep every date, name and cause. Use one idea per sentence.</p>
+            </div>
+          </div>
+          <div class="subject s-green" id="subject-2">
+            <div class="subject-head"><span class="subject-tag">Dyslexia-friendly layout</span><strong>Year 8 English</strong></div>
+            <p>A homework sheet that is easier to follow.</p>
+            <div class="prompt">
+              <div class="prompt-label"><span>Prompt</span><button class="copy-btn" data-copy="s2" aria-label="Copy the Dyslexia-friendly layout prompt">Copy</button></div>
+              <p class="prompt-text" id="s2">Reformat this Year 8 English homework sheet with short paragraphs, numbered instructions, one task per line, key words in bold, no italics and plenty of white space.</p>
+            </div>
+          </div>
+          <div class="subject s-yellow" id="subject-3">
+            <div class="subject-head"><span class="subject-tag">Literal language</span><strong>Year 9 practical</strong></div>
+            <p>Instructions with no idioms.</p>
+            <div class="prompt">
+              <div class="prompt-label"><span>Prompt</span><button class="copy-btn" data-copy="s3" aria-label="Copy the Literal language prompt">Copy</button></div>
+              <p class="prompt-text" id="s3">Rewrite these Year 9 practical instructions with no idioms or figurative language. Number every step and say exactly what to do and when to stop.</p>
+            </div>
+          </div>
+          <div class="subject s-red" id="subject-4">
+            <div class="subject-head"><span class="subject-tag">Attention and working memory</span><strong>Year 11 Business</strong></div>
+            <p>A case study in short chunks.</p>
+            <div class="prompt">
+              <div class="prompt-label"><span>Prompt</span><button class="copy-btn" data-copy="s4" aria-label="Copy the Attention and working memory prompt">Copy</button></div>
+              <p class="prompt-text" id="s4">Break this Year 11 Business case study task into five short chunks, each with a checkbox and a time guide.</p>
+            </div>
+          </div>
+          <div class="subject s-blue" id="subject-5">
+            <div class="subject-head"><span class="subject-tag">Higher attainers</span><strong>Year 9 Geography</strong></div>
+            <p>An extended version with counter-arguments.</p>
+            <div class="prompt">
+              <div class="prompt-label"><span>Prompt</span><button class="copy-btn" data-copy="s5" aria-label="Copy the Higher attainers prompt">Copy</button></div>
+              <p class="prompt-text" id="s5">Take this Year 9 Geography text and write an extended version with two counter-arguments and a question asking which is stronger and why.</p>
+            </div>
+          </div>
+          <div class="subject s-green" id="subject-6">
+            <div class="subject-head"><span class="subject-tag">New to English</span><strong>Year 7 vocabulary</strong></div>
+            <p>A key word list with translations.</p>
+            <div class="prompt">
+              <div class="prompt-label"><span>Prompt</span><button class="copy-btn" data-copy="s6" aria-label="Copy the New to English prompt">Copy</button></div>
+              <p class="prompt-text" id="s6">Create a key vocabulary list for this Year 7 topic with simple definitions, the Punjabi or Urdu translation, and a sentence using each word.</p>
+            </div>
+          </div>
+          </div>
+        </div>
+      </article>
+      <article class="activity">
+        <div class="activity-head"><div class="activity-num">5</div><div><h3>Level a text three ways</h3><div class="time">About 8 minutes</div></div></div>
         <p>Paste in a passage and ask for versions at different reading levels.</p>
         <div class="prompt">
-          <div class="prompt-label"><span>Prompt</span><button class="copy-btn" data-copy="p1">Copy</button></div>
-          <p class="prompt-text" id="p1">Rewrite the passage below in three versions for <span class="blank">[YEAR GROUP]</span> <span class="blank">[SUBJECT]</span>: one for a reading age of <span class="blank">[LOWER AGE]</span>, one at the original level, and one with extra challenge. Keep the same key facts in every version. Under each version, add two comprehension questions that only use that version&#x27;s text.
+          <div class="prompt-label"><span>Prompt</span><button class="copy-btn" data-copy="p6">Copy</button></div>
+          <p class="prompt-text" id="p6">Rewrite the passage below in three versions for <span class="blank">[YEAR GROUP]</span> <span class="blank">[SUBJECT]</span>: one for a reading age of <span class="blank">[LOWER AGE]</span>, one at the original level, and one with extra challenge. Keep the same key facts in every version. Under each version, add two comprehension questions that only use that version&#x27;s text.
 
 <span class="blank">[PASTE YOUR TEXT]</span></p>
         </div>
       </article>
       <article class="activity">
-        <div class="activity-head"><div class="activity-num">2</div><div><h3>Add SEN support</h3><div class="time">About 8 minutes</div></div></div>
+        <div class="activity-head"><div class="activity-num">6</div><div><h3>Add SEN support</h3><div class="time">About 8 minutes</div></div></div>
         <p>Ask for changes that remove barriers without lowering the challenge.</p>
         <div class="prompt">
-          <div class="prompt-label"><span>Prompt</span><button class="copy-btn" data-copy="p2">Copy</button></div>
-          <p class="prompt-text" id="p2">Adapt the simplest version for a student with <span class="blank">[NEED, e.g. dyslexia, ADHD, working memory difficulties]</span>. Break it into short chunks with a heading for each, add a key words box with simple definitions, and turn the questions into a mix of multiple choice and sentence starters. Keep the learning objective the same: <span class="blank">[OBJECTIVE]</span>.</p>
+          <div class="prompt-label"><span>Prompt</span><button class="copy-btn" data-copy="p7">Copy</button></div>
+          <p class="prompt-text" id="p7">Adapt the simplest version for a student with <span class="blank">[NEED, e.g. dyslexia, ADHD, working memory difficulties]</span>. Break it into short chunks with a heading for each, add a key words box with simple definitions, and turn the questions into a mix of multiple choice and sentence starters. Keep the learning objective the same: <span class="blank">[OBJECTIVE]</span>.</p>
         </div>
       </article>
       <article class="activity">
-        <div class="activity-head"><div class="activity-num">3</div><div><h3>Support students learning English</h3><div class="time">About 6 minutes</div></div></div>
+        <div class="activity-head"><div class="activity-num">7</div><div><h3>Support students learning English</h3><div class="time">About 6 minutes</div></div></div>
         <p>Create a vocabulary sheet for students who are new to English.</p>
         <div class="prompt">
-          <div class="prompt-label"><span>Prompt</span><button class="copy-btn" data-copy="p3">Copy</button></div>
-          <p class="prompt-text" id="p3">Create a vocabulary sheet for this text for a student whose first language is <span class="blank">[LANGUAGE]</span>. List the ten most important words, with a simple English definition, the word in <span class="blank">[LANGUAGE]</span>, and an example sentence. Then give three sentence frames they can use to answer the questions.</p>
+          <div class="prompt-label"><span>Prompt</span><button class="copy-btn" data-copy="p8">Copy</button></div>
+          <p class="prompt-text" id="p8">Create a vocabulary sheet for this text for a student whose first language is <span class="blank">[LANGUAGE]</span>. List the ten most important words, with a simple English definition, the word in <span class="blank">[LANGUAGE]</span>, and an example sentence. Then give three sentence frames they can use to answer the questions.</p>
         </div><div class="tip"><span aria-hidden="true">&#9733;</span><span>Ask a colleague or student who speaks the language to check any translations before you use them.</span></div>
       </article>
       <article class="activity">
-        <div class="activity-head"><div class="activity-num">4</div><div><h3>Check what changed</h3><div class="time">About 4 minutes</div></div></div>
+        <div class="activity-head"><div class="activity-num">8</div><div><h3>Check what changed</h3><div class="time">About 4 minutes</div></div></div>
         <p>Before you print anything, check nothing important was lost.</p>
         <div class="prompt">
-          <div class="prompt-label"><span>Prompt</span><button class="copy-btn" data-copy="p4">Copy</button></div>
-          <p class="prompt-text" id="p4">Compare the three versions with my original. List any key fact, idea or subject term that is missing or changed in any version, so I can check it.</p>
+          <div class="prompt-label"><span>Prompt</span><button class="copy-btn" data-copy="p9">Copy</button></div>
+          <p class="prompt-text" id="p9">Compare the three versions with my original. List any key fact, idea or subject term that is missing or changed in any version, so I can check it.</p>
         </div>
       </article>
     <div class="callout c-blue">
