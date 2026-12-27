@@ -105,28 +105,28 @@ WORKSHOPS = [
     "The Prompt Builder on this site does most of the hard thinking for you. Keep it open in another tab."
   ],
   "activities": [
-    {"title": "Open Canvas", "time": "2 minutes",
+    {"title": "Open Canvas",
      "body": "<ol><li>Go to <a href=\"https://gemini.google.com\" target=\"_blank\" rel=\"noopener\">gemini.google.com</a> and start a new chat.</li><li>Choose <strong>Canvas</strong> from the tools menu under the chat box.</li><li>Anything you ask for now opens in a Canvas window beside the chat, with a preview of the working tool.</li></ol>"},
-    {"title": "Warm up with a quick build", "time": "5 minutes",
+    {"title": "Warm up with a quick build",
      "body": "<p>Start with something small so you can see how Canvas works. Pick one of these prompts, paste it in, then press the preview button when it finishes. Try another if you have time.</p>",
      "prompts": [
        ("Random name picker", "Build a random name picker for my classroom. I can paste in a list of student names, press a big Spin button, and one name is picked with a short animation. Picked names are greyed out so nobody is chosen twice until I press Reset. Make the text large enough to read from the back of the room."),
        ("Photosynthesis Explorer", "Build an interactive web page called \"Photosynthesis Explorer\" for secondary school biology students. Include three sliders: Sunlight (0–100%), Water (0–100%), and CO2 (0–100%). Show an animated plant illustration that grows taller and greener as the sliders move toward optimal levels (around 70–90% for each), and wilts or yellows when levels are too low or too high. Add a short live text explanation underneath that updates as the sliders change, explaining what's happening to the plant and why. Keep the layout clean and simple, with labels a 12-year-old could understand."),
        ("Reading Level Adapter", "Build a web tool called \"Reading Level Adapter\" for teachers. It should have a text box where I can paste in a passage of writing, and a button that rewrites the passage into three versions: a simplified version for lower reading ability, a version at the original reading level, and a more challenging/extended version. Display all three side by side. Underneath each version, generate two short comprehension questions based on that specific version text. Keep the design simple and easy to read, with clear headings for each level.")
      ]},
-    {"title": "Build your own tool", "time": "15 minutes",
+    {"title": "Build your own tool",
      "body": "<p>Now make something for your own subject. Choose your subject to see an example, copy the prompt and paste it into Canvas. The highlighted parts are the bits to change for your class.</p>",
      "subjects": SUBJECT_EXAMPLES,
      "after": "<h4>Start from your own idea</h4><p>Use the <a href=\"../prompt-builder.html\">Prompt Builder</a> to fill in the blanks, copy the finished prompt and paste it into Canvas. If you would rather write it yourself, here is the framework.</p>",
      "prompts": ["Build an interactive [TOOL TYPE] called \"[TOOL NAME]\" for [YEAR GROUP] [SUBJECT] students learning about [TOPIC]. The key idea I want students to understand is [KEY IDEA], and a common mistake they make is [MISCONCEPTION]. Students should be able to [WHAT THEY DO] using [CONTROLS]. As they do this, show [WHAT THEY SEE]. When students [ACTION], give feedback that [FEEDBACK STYLE]. Finish with [LEARNING CHECK]. Write all text so a [AGE]-year-old could follow it, using UK spelling. Keep the layout clean and simple, with large buttons that work on [DEVICE]."]},
-    {"title": "Test it and talk back", "time": "8 minutes",
+    {"title": "Test it and talk back",
      "body": "<p>Use your tool the way a student would. Then ask for one change at a time and test again.</p>",
      "prompts": ["Make all the text and buttons bigger so it's readable on the classroom display.", "The [SLIDER OR BUTTON] doesn't update the [DIAGRAM OR CHART]. Fix it so it changes straight away.", "Add a reset button that puts everything back to the start.", "Check it works on a phone held upright and on a tablet, and fix anything that overlaps."],
      "tip": "If a change breaks something, ask Gemini to undo the last change rather than starting again."},
     {"title": "Create a 3D simulation prompt",
      "body": "<p>Paste this into Gemini. Then copy the prompt it writes and paste that into Canvas to build the simulation.</p>",
      "prompts": ["Act as an expert prompt engineer. Use the PARTS framework (Persona, Aim, Recipients, Theme, and Structure) to create an effective prompt for a teacher who wants to create a 3D simulation of a GCSE topic that you pick at random. Keep the prompt generic so it can easily be adapted. Present it as one paragraph."]},
-    {"title": "Share it with students", "time": "3 minutes",
+    {"title": "Share it with students",
      "body": "<ol><li>Press <strong>Share</strong> at the top of the Canvas window and create a public link.</li><li>Post the link in Google Classroom as material or as part of an assignment.</li><li>Open the link on another device first to check it works for students.</li></ol>"}
   ],
   "explore": [
