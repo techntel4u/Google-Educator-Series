@@ -218,9 +218,10 @@ def workshop(w):
           <p class="prompt-text" id="p{pid}">{blanks(ptxt)}</p>
         </div>"""
         tip = f'<div class="tip"><span aria-hidden="true">&#9733;</span><span>{e(a["tip"])}</span></div>' if a.get("tip") else ""
+        time = f'<div class="time">About {a["time"]}</div>' if a.get("time") else ""
         acts.append(f"""
       <article class="activity">
-        <div class="activity-head"><div class="activity-num">{i}</div><div><h3>{e(a['title'])}</h3><div class="time">About {a['time']}</div></div></div>
+        <div class="activity-head"><div class="activity-num">{i}</div><div><h3>{e(a['title'])}</h3>{time}</div></div>
         {a['body']}{subject_examples(a['subjects'], *a.get('picker', ())) if a.get('subjects') else ''}{a.get('after', '')}{prompts}{tip}
       </article>""")
     intro = "".join(f"<p>{e(p)}</p>" for p in w["intro"])
