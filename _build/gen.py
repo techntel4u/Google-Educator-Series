@@ -62,6 +62,7 @@ def blanks(text):
 
 
 def subject_examples(items, label="Your subject", choose="Choose your subject"):
+    placeholder = f'<option value="">{choose}</option>' if choose else ""
     options = "".join(f'<option value="subject-{n}">{e(it[0])}</option>' for n, it in enumerate(items, 1))
     panels = "".join(f"""
           <div class="subject s-{colour}" id="subject-{n}">
@@ -75,7 +76,7 @@ def subject_examples(items, label="Your subject", choose="Choose your subject"):
     return f"""
         <div class="subject-picker" data-subject-picker>
           <div class="field"><label for="subject-select">{label}</label>
-          <select id="subject-select" autocomplete="off"><option value="">{choose}</option>{options}</select></div>
+          <select id="subject-select" autocomplete="off">{placeholder}{options}</select></div>
           <div class="subject-panels" aria-live="polite">{panels}
           </div>
         </div>"""
